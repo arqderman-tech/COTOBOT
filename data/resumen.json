@@ -1,35 +1,35 @@
 {
-  "fecha": "20261128",
-  "total_productos": 15039,
-  "variacion_dia": 0.03,
-  "variacion_7d": 0.14,
-  "variacion_mes": 1.26,
-  "variacion_6m": 7.95,
+  "fecha": "20261129",
+  "total_productos": 15036,
+  "variacion_dia": -0.0,
+  "variacion_7d": 0.13,
+  "variacion_mes": 1.32,
+  "variacion_6m": 7.94,
   "variacion_anio": null,
   "categorias_dia": [
     {
       "categoria": "Almacén",
-      "variacion_pct_promedio": 0.15,
-      "productos_subieron": 33,
-      "productos_bajaron": 2,
-      "productos_sin_cambio": 2917,
-      "total_productos": 2952
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 2945,
+      "total_productos": 2945
     },
     {
       "categoria": "Frescos",
-      "variacion_pct_promedio": -0.1,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 9,
-      "productos_sin_cambio": 1684,
-      "total_productos": 1693
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 1690,
+      "total_productos": 1690
     },
     {
       "categoria": "Congelados",
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 146,
-      "total_productos": 146
+      "productos_sin_cambio": 145,
+      "total_productos": 145
     },
     {
       "categoria": "Limpieza",
@@ -44,8 +44,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 703,
-      "total_productos": 703
+      "productos_sin_cambio": 701,
+      "total_productos": 701
     },
     {
       "categoria": "con Relleno > Rellenas Dulces > Panaderia > Galletitas Y Bizcochos > Galletitas Rellenas > Galletitas Dulces > Galletitas > Almacén",
@@ -188,8 +188,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 52,
-      "total_productos": 52
+      "productos_sin_cambio": 51,
+      "total_productos": 51
     },
     {
       "categoria": "Vodka > Bebidas con Alcohol > Bebidas Blancas y Destiladas > Bebidas > BEBIDAS CON ALCOHOL > BEBIDAS BLANCAS Y DESTILADAS",
@@ -257,11 +257,11 @@
     },
     {
       "categoria": "Vinos Blancos > Vinos > Bebidas con Alcohol > Bebidas",
-      "variacion_pct_promedio": 0.15,
-      "productos_subieron": 2,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 312,
-      "total_productos": 314
+      "productos_sin_cambio": 315,
+      "total_productos": 315
     },
     {
       "categoria": "Vinos Generosos > Champañas > Champagne y Espumantes > Bebidas con Alcohol > Bebidas",
@@ -297,11 +297,11 @@
     },
     {
       "categoria": "Vinos Tintos > Vinos > Bebidas con Alcohol > Bebidas",
-      "variacion_pct_promedio": 0.02,
-      "productos_subieron": 1,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 1020,
-      "total_productos": 1021
+      "productos_sin_cambio": 1022,
+      "total_productos": 1022
     },
     {
       "categoria": "Bebidas con Alcohol > Bebidas > BEBIDAS CON ALCOHOL > Aperitivos > Aperitivo Bitter > APERITIVOS",
@@ -441,10 +441,10 @@
     },
     {
       "categoria": "Almacén > Aderezos y Salsas > Aderezo Caesar",
-      "variacion_pct_promedio": -0.63,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 8,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 9,
       "total_productos": 9
     },
     {
@@ -460,8 +460,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 20,
-      "total_productos": 20
+      "productos_sin_cambio": 19,
+      "total_productos": 19
     },
     {
       "categoria": "Arroz y Legumbres > Almacén",
@@ -553,10 +553,10 @@
     },
     {
       "categoria": "Almacén > Aderezos y Salsas",
-      "variacion_pct_promedio": 0.06,
-      "productos_subieron": 2,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 32,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 35,
       "total_productos": 35
     },
     {
@@ -609,10 +609,10 @@
     },
     {
       "categoria": "Hierbas Aromáticas > Frutas y Verduras > Frescos",
-      "variacion_pct_promedio": -6.25,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 0,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 1,
       "total_productos": 1
     },
     {
@@ -740,8 +740,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 39,
-      "total_productos": 39
+      "productos_sin_cambio": 38,
+      "total_productos": 38
     },
     {
       "categoria": "Frutillas > Frutas y Verduras > Frutas > Frescos",
@@ -764,8 +764,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 13,
-      "total_productos": 13
+      "productos_sin_cambio": 11,
+      "total_productos": 11
     },
     {
       "categoria": "Frutas y Verduras > Frescos > Cereales y Harinas",
@@ -1337,10 +1337,10 @@
     },
     {
       "categoria": "Manzanas > Frutas y Verduras > Frutas > Frescos",
-      "variacion_pct_promedio": -1.3,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 10,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 11,
       "total_productos": 11
     },
     {
@@ -1348,8 +1348,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 62,
-      "total_productos": 62
+      "productos_sin_cambio": 61,
+      "total_productos": 61
     },
     {
       "categoria": "Medallones de Carne Vacuna > Hamburguesas y Milanesas > Hamburguesas y Medallones > Congelados",
@@ -1444,8 +1444,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 11,
-      "total_productos": 11
+      "productos_sin_cambio": 10,
+      "total_productos": 10
     },
     {
       "categoria": "Limpieza de Cocina > Limpieza > Limpiadores de Cocina",
@@ -1628,8 +1628,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 3,
-      "total_productos": 3
+      "productos_sin_cambio": 2,
+      "total_productos": 2
     },
     {
       "categoria": "Panaderia > Bizcochos > Arroz Dulce > Almacén",
@@ -1665,10 +1665,10 @@
     },
     {
       "categoria": "Mostazas > Almacén > Aderezos y Salsas",
-      "variacion_pct_promedio": -0.31,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 17,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 18,
       "total_productos": 18
     },
     {
@@ -1836,8 +1836,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 14,
-      "total_productos": 14
+      "productos_sin_cambio": 13,
+      "total_productos": 13
     },
     {
       "categoria": "Panaderia > Obleas > Galletitas Y Bizcochos > Galletitas Rellenas y Obleas > Galletitas Rellenas > Galletitas > Almacén",
@@ -1908,8 +1908,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 25,
-      "total_productos": 25
+      "productos_sin_cambio": 24,
+      "total_productos": 24
     },
     {
       "categoria": "Panaderia > Galletitas Y Bizcochos > Galletas, Tostadas y Grisines > Galletas y Grisines > Galletas de Arroz > Galletas Y Grisines > Galletas > Almacén",
@@ -2220,8 +2220,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 61,
-      "total_productos": 61
+      "productos_sin_cambio": 59,
+      "total_productos": 59
     },
     {
       "categoria": "Panificados > Panaderia > Pan Pebete > Almacén",
@@ -2393,10 +2393,10 @@
     },
     {
       "categoria": "Pastas Secas > Pasta Seca, Lista y Rellenas > Huevo > Almacén",
-      "variacion_pct_promedio": 0.28,
-      "productos_subieron": 1,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 36,
+      "productos_sin_cambio": 37,
       "total_productos": 37
     },
     {
@@ -2468,8 +2468,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 76,
-      "total_productos": 76
+      "productos_sin_cambio": 75,
+      "total_productos": 75
     },
     {
       "categoria": "Papas con Formas > Papas Congeladas / Fritas > Congelados",
@@ -2772,8 +2772,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 216,
-      "total_productos": 216
+      "productos_sin_cambio": 215,
+      "total_productos": 215
     },
     {
       "categoria": "Perfumería > Cuidado del Cabello > Coloración Masculina > Coloración",
@@ -3025,10 +3025,10 @@
     },
     {
       "categoria": "Pescado de Mar > Pescaderia > Filete > Congelados",
-      "variacion_pct_promedio": -1.28,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 12,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 13,
       "total_productos": 13
     },
     {
@@ -3097,10 +3097,10 @@
     },
     {
       "categoria": "Pescaderia > Frescos > Filete",
-      "variacion_pct_promedio": 1.41,
-      "productos_subieron": 1,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 8,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 10,
       "total_productos": 10
     },
     {
@@ -3161,10 +3161,10 @@
     },
     {
       "categoria": "Rebozados > Pescaderia > Congelados",
-      "variacion_pct_promedio": 0.0,
+      "variacion_pct_promedio": -0.58,
       "productos_subieron": 0,
-      "productos_bajaron": 0,
-      "productos_sin_cambio": 39,
+      "productos_bajaron": 1,
+      "productos_sin_cambio": 38,
       "total_productos": 39
     },
     {
@@ -3177,10 +3177,10 @@
     },
     {
       "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos",
-      "variacion_pct_promedio": -1.91,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 2,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 3,
       "total_productos": 3
     },
     {
@@ -3324,8 +3324,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 45,
-      "total_productos": 45
+      "productos_sin_cambio": 44,
+      "total_productos": 44
     },
     {
       "categoria": "Postres Helados > Helados y Postres > Helados > Congelados",
@@ -3369,10 +3369,10 @@
     },
     {
       "categoria": "Salsa Picante > Otros > Almacén > Aderezos y Salsas",
-      "variacion_pct_promedio": 0.43,
-      "productos_subieron": 1,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 0,
+      "productos_sin_cambio": 1,
       "total_productos": 1
     },
     {
@@ -3417,10 +3417,10 @@
     },
     {
       "categoria": "Salsas y Puré de Tomate > Pesto > Almacén",
-      "variacion_pct_promedio": -5.2,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 0,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 1,
       "total_productos": 1
     },
     {
@@ -3473,10 +3473,10 @@
     },
     {
       "categoria": "Salsa Guacamole > Almacén > Aderezos y Salsas",
-      "variacion_pct_promedio": -1.6,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 1,
-      "productos_sin_cambio": 2,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 3,
       "total_productos": 3
     },
     {
@@ -3489,10 +3489,10 @@
     },
     {
       "categoria": "Salsa Picante > Almacén > Aderezos y Salsas",
-      "variacion_pct_promedio": -0.09,
-      "productos_subieron": 1,
-      "productos_bajaron": 3,
-      "productos_sin_cambio": 18,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 22,
       "total_productos": 22
     },
     {
@@ -3665,10 +3665,10 @@
     },
     {
       "categoria": "Semola > Pastas Secas > Pasta Seca, Lista y Rellenas > Almacén",
-      "variacion_pct_promedio": 0.73,
-      "productos_subieron": 10,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 130,
+      "productos_sin_cambio": 140,
       "total_productos": 140
     },
     {
@@ -4020,8 +4020,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 4,
-      "total_productos": 4
+      "productos_sin_cambio": 3,
+      "total_productos": 3
     },
     {
       "categoria": "Sin Tacc > Arroz y Legumbres > Arroz > Almacén > ARROZ > ALIMENTOS SECOS",
@@ -4108,8 +4108,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 44,
-      "total_productos": 44
+      "productos_sin_cambio": 45,
+      "total_productos": 45
     },
     {
       "categoria": "Sidras y Bebidas Fizz > Champagne y Espumantes > Bebidas con Alcohol > Bebidas Fizz > Bebidas",
@@ -4460,8 +4460,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 10,
-      "total_productos": 10
+      "productos_sin_cambio": 9,
+      "total_productos": 9
     },
     {
       "categoria": "Tomate Triturado > Salsas y Puré de Tomate > Conservas De Tomate > Almacén",
@@ -4697,18 +4697,18 @@
     },
     {
       "categoria": "Verduras > Tomates > Hortalizas > Frutas y Verduras > Frescos",
-      "variacion_pct_promedio": 1.98,
-      "productos_subieron": 1,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 14,
+      "productos_sin_cambio": 15,
       "total_productos": 15
     },
     {
       "categoria": "Verduras > Verdura Empacada > Frutas y Verduras > Frescos",
-      "variacion_pct_promedio": 0.26,
-      "productos_subieron": 1,
-      "productos_bajaron": 34,
-      "productos_sin_cambio": 49,
+      "variacion_pct_promedio": 0.0,
+      "productos_subieron": 0,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 84,
       "total_productos": 84
     },
     {
@@ -5177,10 +5177,10 @@
     },
     {
       "categoria": "Frescos > Carniceria > Carnes > Bovinos",
-      "variacion_pct_promedio": -1.5,
+      "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
-      "productos_bajaron": 3,
-      "productos_sin_cambio": 30,
+      "productos_bajaron": 0,
+      "productos_sin_cambio": 33,
       "total_productos": 33
     },
     {
@@ -5252,8 +5252,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 131,
-      "total_productos": 131
+      "productos_sin_cambio": 130,
+      "total_productos": 130
     },
     {
       "categoria": "Fernet > Bebidas con Alcohol > Bebidas > Aperitivos",
@@ -5458,117 +5458,117 @@
   ],
   "ranking_baja_dia": [
     {
-      "plu": "13380",
-      "nombre": "Jamon Cocido Clásico Fetead Lario X Kg",
-      "marca": "Lario",
-      "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
-      "precio_antes": 24189.0,
-      "precio_hoy": 16119.0,
-      "precio_actual_hoy": 16119.0,
-      "diff_abs": -8070.0,
-      "diff_pct": -33.36
-    },
-    {
-      "plu": "13379",
-      "nombre": "Jamon Cocido Clasico Lario x Kg (Por pieza)",
-      "marca": "Lario",
-      "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
-      "precio_antes": 24189.0,
-      "precio_hoy": 16119.0,
-      "precio_actual_hoy": 16119.0,
-      "diff_abs": -8070.0,
-      "diff_pct": -33.36
-    },
-    {
-      "plu": "47984",
-      "nombre": "Paleta Del Centro  Estancias Coto X KG",
-      "marca": "Estancias Coto",
-      "categoria": "Frescos > Carniceria > Carnes > Bovinos",
-      "precio_antes": 15799.0,
-      "precio_hoy": 12499.0,
-      "precio_actual_hoy": 12499.0,
-      "diff_abs": -3300.0,
-      "diff_pct": -20.89
-    },
-    {
-      "plu": "14175",
-      "nombre": "Pategras . La Maria Pi X 1 Kgm",
-      "marca": "La Maria Pilar",
-      "categoria": "Quesos > Queso Semiduro > Pategras > Frescos",
-      "precio_antes": 24899.0,
-      "precio_hoy": 19999.0,
-      "precio_actual_hoy": 19999.0,
-      "diff_abs": -4900.0,
-      "diff_pct": -19.68
-    },
-    {
-      "plu": "17387",
-      "nombre": "Port Salut La Maria Pilar X Kg",
-      "marca": "La Maria Pilar",
-      "categoria": "Quesos Blandos > Quesos > Queso Port Salut > Frescos",
-      "precio_antes": 15999.0,
-      "precio_hoy": 12999.0,
-      "precio_actual_hoy": 12999.0,
-      "diff_abs": -3000.0,
-      "diff_pct": -18.75
-    },
-    {
-      "plu": "14174",
-      "nombre": "Q.Barra Dambo . La Maria Pi X 1 Kgm",
-      "marca": "La Maria Pilar",
-      "categoria": "Quesos > Queso Semiduro > Queso Feteado > Frescos > Danbo > Barras",
-      "precio_antes": 19599.0,
-      "precio_hoy": 15999.0,
-      "precio_actual_hoy": 15999.0,
-      "diff_abs": -3600.0,
-      "diff_pct": -18.37
-    },
-    {
-      "plu": "41561",
-      "nombre": "Queso Port Salut Light Trozado La Maria Pilar Xkg 1 Kgm",
-      "marca": "La Maria Pilar",
-      "categoria": "Quesos Blandos > Quesos > Queso Port Salut > Frescos",
-      "precio_antes": 16999.0,
-      "precio_hoy": 13999.0,
-      "precio_actual_hoy": 13999.0,
-      "diff_abs": -3000.0,
-      "diff_pct": -17.65
-    },
-    {
-      "plu": "39688",
-      "nombre": "Filete De Merluza Despinado Congelado X Kg\r\n",
+      "plu": "94544",
+      "nombre": "Medallon De Merluza Rebozado Natural Prefrito Congelado X Kg\r\n",
       "marca": "Nuestra Pescaderia",
-      "categoria": "Pescado de Mar > Pescaderia > Filete > Congelados",
-      "precio_antes": 11990.0,
-      "precio_hoy": 9990.0,
-      "precio_actual_hoy": 9990.0,
-      "diff_abs": -2000.0,
-      "diff_pct": -16.68
+      "categoria": "Rebozados > Pescaderia > Congelados",
+      "precio_antes": 8499.0,
+      "precio_hoy": 6590.0,
+      "precio_actual_hoy": 6590.0,
+      "diff_abs": -1909.0,
+      "diff_pct": -22.46
     },
     {
-      "plu": "17834",
-      "nombre": "Filete De Merluza Despinado Fresco X Kg\r\n",
-      "marca": "Nuestra Pescaderia",
-      "categoria": "Pescaderia > Frescos > Filete",
-      "precio_antes": 11990.0,
-      "precio_hoy": 9990.0,
-      "precio_actual_hoy": 9990.0,
-      "diff_abs": -2000.0,
-      "diff_pct": -16.68
+      "plu": "515962",
+      "nombre": "Pinza De Depilar Degradé Violeta-Naranja Basicare",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Accesorios para Uñas y Pies > Accesorios",
+      "precio_antes": 16655.0,
+      "precio_hoy": 16655.0,
+      "precio_actual_hoy": 16655.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     },
     {
-      "plu": "17543",
-      "nombre": "Queso Cremoso La Maria Pilar X Kg",
-      "marca": "La Maria Pilar",
-      "categoria": "Quesos Blandos > Quesos > Queso Cremoso > Frescos",
-      "precio_antes": 14399.0,
-      "precio_hoy": 11999.0,
-      "precio_actual_hoy": 11999.0,
-      "diff_abs": -2400.0,
-      "diff_pct": -16.67
+      "plu": "564259",
+      "nombre": "Cepillo Y Piedra Pomez Basicare 1u.",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Accesorios para Uñas y Pies > Accesorios",
+      "precio_antes": 13149.0,
+      "precio_hoy": 13149.0,
+      "precio_actual_hoy": 13149.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "plu": "564290",
+      "nombre": "Peine Con Mango Basicare 1u.",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Elementos para el Cabello > Accesorios",
+      "precio_antes": 17278.0,
+      "precio_hoy": 17278.0,
+      "precio_actual_hoy": 17278.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "plu": "564261",
+      "nombre": "Alicate Para Uñas Cuchilla Curva Basicare 1u.",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Accesorios para Uñas y Pies > Accesorios",
+      "precio_antes": 9000.0,
+      "precio_hoy": 9000.0,
+      "precio_actual_hoy": 9000.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "plu": "564279",
+      "nombre": "Peine De Bolsillo Basicare 1u.",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Elementos para el Cabello > Accesorios",
+      "precio_antes": 8906.0,
+      "precio_hoy": 8906.0,
+      "precio_actual_hoy": 8906.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "plu": "515939",
+      "nombre": "Peine Rastrillo Basicare",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Elementos para el Cabello > Accesorios",
+      "precio_antes": 11899.0,
+      "precio_hoy": 11899.0,
+      "precio_actual_hoy": 11899.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "plu": "564321",
+      "nombre": "Separador De Dedos De Pie Basicare 2u.",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Accesorios para Uñas y Pies > Accesorios",
+      "precio_antes": 5870.0,
+      "precio_hoy": 5870.0,
+      "precio_actual_hoy": 5870.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "plu": "610205",
+      "nombre": "Broche Para Pelo Doble M Tao 1u",
+      "marca": "Tao",
+      "categoria": "Perfumería > Elementos para el Cabello > Accesorios",
+      "precio_antes": 2730.99,
+      "precio_hoy": 2730.99,
+      "precio_actual_hoy": 2730.99,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
+    },
+    {
+      "plu": "564285",
+      "nombre": "Mini Banditas Para Cabello Elástico Negro Basicare 1u.",
+      "marca": "Basicare",
+      "categoria": "Perfumería > Accesorios Femeninos > Accesorios",
+      "precio_antes": 6828.0,
+      "precio_hoy": 6828.0,
+      "precio_actual_hoy": 6828.0,
+      "diff_abs": 0.0,
+      "diff_pct": 0.0
     }
   ],
-  "productos_subieron_dia": 54,
-  "productos_bajaron_dia": 61,
-  "productos_sin_cambio_dia": 14920
+  "productos_subieron_dia": 0,
+  "productos_bajaron_dia": 1,
+  "productos_sin_cambio_dia": 15006
 }

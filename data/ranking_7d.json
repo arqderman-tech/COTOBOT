@@ -66,6 +66,17 @@
     "diff_pct": 47.4
   },
   {
+    "plu": "126",
+    "nombre": "Fiambre De Cerdo CAMPO AUSTRAL X Kg (Por pieza)",
+    "marca": "Campo Austral",
+    "categoria": "JAMON Y PALETA COCIDA > Frescos > Fiambres > Fiambre de Cerdo > FIAMBRES > FIAMBRERIA > ALIMENTOS FRESCOS",
+    "precio_antes": 11529.0,
+    "precio_hoy": 16965.0,
+    "precio_actual_hoy": 16965.0,
+    "diff_abs": 5436.0,
+    "diff_pct": 47.15
+  },
+  {
     "plu": "34896",
     "nombre": "Fiamb.D/Cerdo Feteado Campo Austra Xkg",
     "marca": "Campo Austral",
@@ -77,15 +88,15 @@
     "diff_pct": 47.15
   },
   {
-    "plu": "126",
-    "nombre": "Fiambre De Cerdo CAMPO AUSTRAL X Kg (Por pieza)",
-    "marca": "Campo Austral",
-    "categoria": "JAMON Y PALETA COCIDA > Frescos > Fiambres > Fiambre de Cerdo > FIAMBRES > FIAMBRERIA > ALIMENTOS FRESCOS",
-    "precio_antes": 11529.0,
-    "precio_hoy": 16965.0,
-    "precio_actual_hoy": 16965.0,
-    "diff_abs": 5436.0,
-    "diff_pct": 47.15
+    "plu": "633374",
+    "nombre": "Avena Granix Mix Arándanos, Quinoa, Chía y Girasol 60g",
+    "marca": "Granix",
+    "categoria": "Cereales > Avena > Almacén",
+    "precio_antes": 1370.0,
+    "precio_hoy": 1990.0,
+    "precio_actual_hoy": 1990.0,
+    "diff_abs": 620.0,
+    "diff_pct": 45.26
   },
   {
     "plu": "40610",
@@ -165,6 +176,17 @@
     "diff_pct": 42.9
   },
   {
+    "plu": "949",
+    "nombre": "Salchichón Primavera EBRO X Kg (Por pieza)",
+    "marca": "Ebro",
+    "categoria": "Salchichón > Frescos > Fiambres",
+    "precio_antes": 8509.0,
+    "precio_hoy": 12159.0,
+    "precio_actual_hoy": 12159.0,
+    "diff_abs": 3650.0,
+    "diff_pct": 42.9
+  },
+  {
     "plu": "38097",
     "nombre": "Bacalao Noruego Ling X Kg\r\n",
     "marca": "Nuestra Pescaderia",
@@ -187,17 +209,6 @@
     "diff_pct": 42.11
   },
   {
-    "plu": "94544",
-    "nombre": "Medallon De Merluza Rebozado Natural Prefrito Congelado X Kg\r\n",
-    "marca": "Nuestra Pescaderia",
-    "categoria": "Rebozados > Pescaderia > Congelados",
-    "precio_antes": 5990.0,
-    "precio_hoy": 8499.0,
-    "precio_actual_hoy": 6799.2,
-    "diff_abs": 2509.0,
-    "diff_pct": 41.89
-  },
-  {
     "plu": "40294",
     "nombre": "Raba Rebozada Prefrita Congelado X Kg\r\n",
     "marca": "Nuestra Pescaderia",
@@ -207,16 +218,5 @@
     "precio_actual_hoy": 33599.2,
     "diff_abs": 12009.0,
     "diff_pct": 40.04
-  },
-  {
-    "plu": "492886",
-    "nombre": "Varitas De Surimi Kanikama 250 Gr\r\n",
-    "marca": "Kanikama",
-    "categoria": "Varitas de Surimi > Pescaderia > Congelados",
-    "precio_antes": 4999.0,
-    "precio_hoy": 6999.0,
-    "precio_actual_hoy": 5599.2,
-    "diff_abs": 2000.0,
-    "diff_pct": 40.01
   }
 ]
