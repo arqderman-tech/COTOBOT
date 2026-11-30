@@ -1,49 +1,5 @@
 [
   {
-    "plu": "17859",
-    "nombre": "Mejillon Pelado Cocido Chileno Congelado X Kg\r\n",
-    "marca": "Nuestra Pescaderia",
-    "categoria": "Pescaderia > Mariscos > Congelados",
-    "precio_antes": 9990.0,
-    "precio_hoy": 23999.0,
-    "precio_actual_hoy": 19199.2,
-    "diff_abs": 14009.0,
-    "diff_pct": 140.23
-  },
-  {
-    "plu": "17703",
-    "nombre": "Bola De Lomo  De Cerdo X KG",
-    "marca": "Coto",
-    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 5999.0,
-    "precio_hoy": 12000.0,
-    "precio_actual_hoy": 12000.0,
-    "diff_abs": 6001.0,
-    "diff_pct": 100.03
-  },
-  {
-    "plu": "17726",
-    "nombre": "Cuadrada De Cerdo X KG",
-    "marca": "Coto",
-    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 5999.0,
-    "precio_hoy": 12000.0,
-    "precio_actual_hoy": 12000.0,
-    "diff_abs": 6001.0,
-    "diff_pct": 100.03
-  },
-  {
-    "plu": "17705",
-    "nombre": "Nalga  De Cerdo X KG",
-    "marca": "Coto",
-    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 5999.0,
-    "precio_hoy": 12000.0,
-    "precio_actual_hoy": 12000.0,
-    "diff_abs": 6001.0,
-    "diff_pct": 100.03
-  },
-  {
     "plu": "11864",
     "nombre": "Jamon Cocido Español Fetead El Pozo Xkg 1 Kgm",
     "marca": "El Pozo",
@@ -72,7 +28,7 @@
     "categoria": "Sémola > Harinas > Frutas y Verduras > Frescos > Dietetica > Almacén",
     "precio_antes": 1999.0,
     "precio_hoy": 3749.0,
-    "precio_actual_hoy": 3186.65,
+    "precio_actual_hoy": 3749.0,
     "diff_abs": 1750.0,
     "diff_pct": 87.54
   },
@@ -94,7 +50,7 @@
     "categoria": "Barbacoa > Almacén > Aderezos y Salsas",
     "precio_antes": 3089.0,
     "precio_hoy": 5649.0,
-    "precio_actual_hoy": 4228.28,
+    "precio_actual_hoy": 4236.75,
     "diff_abs": 2560.0,
     "diff_pct": 82.87
   },
@@ -160,7 +116,7 @@
     "categoria": "Infusiones > Frutas y Verduras > Frescos > Dietetica > Cacao en Polvo > Almacén",
     "precio_antes": 4499.0,
     "precio_hoy": 7799.0,
-    "precio_actual_hoy": 6629.15,
+    "precio_actual_hoy": 7799.0,
     "diff_abs": 3300.0,
     "diff_pct": 73.35
   },
@@ -176,8 +132,8 @@
     "diff_pct": 70.01
   },
   {
-    "plu": "45271",
-    "nombre": "Filete De Bacalao Salado Hidratado Congelado X Kg",
+    "plu": "45270",
+    "nombre": "Bacalao Salado Lomo Hidratado X Kg \r\n",
     "marca": "Nuestra Pescaderia",
     "categoria": "Pescaderia > Especiales > Congelados",
     "precio_antes": 19999.0,
@@ -187,8 +143,8 @@
     "diff_pct": 65.0
   },
   {
-    "plu": "45270",
-    "nombre": "Bacalao Salado Lomo Hidratado X Kg \r\n",
+    "plu": "45271",
+    "nombre": "Filete De Bacalao Salado Hidratado Congelado X Kg",
     "marca": "Nuestra Pescaderia",
     "categoria": "Pescaderia > Especiales > Congelados",
     "precio_antes": 19999.0,
@@ -218,5 +174,49 @@
     "precio_actual_hoy": 96000.0,
     "diff_abs": 37281.0,
     "diff_pct": 63.49
+  },
+  {
+    "plu": "571007",
+    "nombre": "Vino Malbec D.O.C. Norton 750ml",
+    "marca": "Norton",
+    "categoria": "Vinos Tintos > Vinos > Bebidas con Alcohol > Bebidas",
+    "precio_antes": 11746.0,
+    "precio_hoy": 19036.0,
+    "precio_actual_hoy": 12691.3,
+    "diff_abs": 7290.0,
+    "diff_pct": 62.06
+  },
+  {
+    "plu": "17859",
+    "nombre": "Mejillon Pelado Cocido Chileno Congelado X Kg\r\n",
+    "marca": "Nuestra Pescaderia",
+    "categoria": "Pescaderia > Mariscos > Congelados",
+    "precio_antes": 9990.0,
+    "precio_hoy": 15990.0,
+    "precio_actual_hoy": 15990.0,
+    "diff_abs": 6000.0,
+    "diff_pct": 60.06
+  },
+  {
+    "plu": "18118",
+    "nombre": "Poroto De Soja Cosecha Criolla 500g",
+    "marca": "Cosecha Criolla",
+    "categoria": "Legumbres > Frutas y Verduras > Frescos",
+    "precio_antes": 999.0,
+    "precio_hoy": 1599.0,
+    "precio_actual_hoy": 1599.0,
+    "diff_abs": 600.0,
+    "diff_pct": 60.06
+  },
+  {
+    "plu": "17414",
+    "nombre": "Chuleta De Jamón De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 3999.0,
+    "precio_hoy": 6400.0,
+    "precio_actual_hoy": 6400.0,
+    "diff_abs": 2401.0,
+    "diff_pct": 60.04
   }
 ]
