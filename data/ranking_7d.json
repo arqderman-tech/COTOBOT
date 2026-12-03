@@ -1,14 +1,14 @@
 [
   {
-    "plu": "18117",
-    "nombre": "Garbanzo Cosecha Criolla 500g",
-    "marca": "Cosecha Criolla",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 1199.0,
-    "precio_hoy": 2999.0,
-    "precio_actual_hoy": 2999.0,
-    "diff_abs": 1800.0,
-    "diff_pct": 150.13
+    "plu": "563822",
+    "nombre": "Salsa Bbq Original Tgi Fridays 396g",
+    "marca": "Tgi Fridays",
+    "categoria": "Almacén > Aderezos y Salsas",
+    "precio_antes": 6715.0,
+    "precio_hoy": 16950.0,
+    "precio_actual_hoy": 16950.0,
+    "diff_abs": 10235.0,
+    "diff_pct": 152.42
   },
   {
     "plu": "583237",
@@ -22,17 +22,6 @@
     "diff_pct": 140.03
   },
   {
-    "plu": "73162",
-    "nombre": "Poroto Alubia A Granel Por Kg",
-    "marca": "Coto",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 2899.0,
-    "precio_hoy": 6499.0,
-    "precio_actual_hoy": 6499.0,
-    "diff_abs": 3600.0,
-    "diff_pct": 124.18
-  },
-  {
     "plu": "583238",
     "nombre": "Queso Natural Para Plancha EL PASTOR 175g",
     "marca": "El Pastor",
@@ -42,28 +31,6 @@
     "precio_actual_hoy": 10899.0,
     "diff_abs": 5900.0,
     "diff_pct": 118.02
-  },
-  {
-    "plu": "18097",
-    "nombre": "Poroto Negro Cosecha Criolla 500g",
-    "marca": "Cosecha Criolla",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 1599.0,
-    "precio_hoy": 3399.0,
-    "precio_actual_hoy": 3399.0,
-    "diff_abs": 1800.0,
-    "diff_pct": 112.57
-  },
-  {
-    "plu": "18099",
-    "nombre": "Poroto Alubia Cosecha Criolla 500g",
-    "marca": "Cosecha Criolla",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 1799.0,
-    "precio_hoy": 3799.0,
-    "precio_actual_hoy": 3799.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 111.17
   },
   {
     "plu": "43626",
@@ -77,17 +44,6 @@
     "diff_pct": 105.6
   },
   {
-    "plu": "628744",
-    "nombre": "Porotos mung Cosecha Criolla 500g",
-    "marca": ".",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 2499.0,
-    "precio_hoy": 4999.0,
-    "precio_actual_hoy": 4999.0,
-    "diff_abs": 2500.0,
-    "diff_pct": 100.04
-  },
-  {
     "plu": "525292",
     "nombre": "Arroz Arborio Terrasana Paq 500 Grm",
     "marca": "Terrasana",
@@ -97,28 +53,6 @@
     "precio_actual_hoy": 7399.0,
     "diff_abs": 3600.0,
     "diff_pct": 94.76
-  },
-  {
-    "plu": "39957",
-    "nombre": "Arvejas Partida A Granel Por Kg",
-    "marca": "Coto",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 1799.0,
-    "precio_hoy": 3299.0,
-    "precio_actual_hoy": 3299.0,
-    "diff_abs": 1500.0,
-    "diff_pct": 83.38
-  },
-  {
-    "plu": "18119",
-    "nombre": "Arvejas Partidas Cosecha Criolla 500g",
-    "marca": "Cosecha Criolla",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1799.0,
-    "precio_actual_hoy": 1799.0,
-    "diff_abs": 800.0,
-    "diff_pct": 80.08
   },
   {
     "plu": "514422",
@@ -165,6 +99,17 @@
     "diff_pct": 78.58
   },
   {
+    "plu": "563827",
+    "nombre": "Salsa En Polvo Clasico Tajin 142g",
+    "marca": "Tajin",
+    "categoria": "Almacén > Aderezos y Salsas",
+    "precio_antes": 16425.0,
+    "precio_hoy": 29000.0,
+    "precio_actual_hoy": 29000.0,
+    "diff_abs": 12575.0,
+    "diff_pct": 76.56
+  },
+  {
     "plu": "481585",
     "nombre": "Queso De Mezcla Añejo Pata Vie EL PASTOR Paq 200 Grm",
     "marca": "El Pastor",
@@ -187,26 +132,15 @@
     "diff_pct": 75.01
   },
   {
-    "plu": "18114",
-    "nombre": "Maíz Pisado Blanco Cosecha Criolla 500g",
-    "marca": "Cosecha Criolla",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 1099.0,
-    "precio_hoy": 1899.0,
-    "precio_actual_hoy": 1899.0,
-    "diff_abs": 800.0,
-    "diff_pct": 72.79
-  },
-  {
-    "plu": "18116",
-    "nombre": "Maíz Pisingallo Cosecha Criolla 500g",
-    "marca": "Cosecha Criolla",
-    "categoria": "Legumbres > Frutas y Verduras > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1699.0,
-    "precio_actual_hoy": 1699.0,
-    "diff_abs": 700.0,
-    "diff_pct": 70.07
+    "plu": "2734",
+    "nombre": "Dulce De Leche ILOLAY Repostero Pote 400g",
+    "marca": "Ilolay",
+    "categoria": "Lácteos > Frescos > Dulce de Leche",
+    "precio_antes": 2659.0,
+    "precio_hoy": 4585.0,
+    "precio_actual_hoy": 2292.5,
+    "diff_abs": 1926.0,
+    "diff_pct": 72.43
   },
   {
     "plu": "514423",
@@ -218,5 +152,71 @@
     "precio_actual_hoy": 4699.0,
     "diff_abs": 1900.0,
     "diff_pct": 67.88
+  },
+  {
+    "plu": "268985",
+    "nombre": "Dulce De Membrillo Esnaola 700g",
+    "marca": "Esnaola",
+    "categoria": "Quesos > Membrillo > Frescos > FIAMBRERIA > Dulces > DULCES > ALIMENTOS FRESCOS",
+    "precio_antes": 8499.0,
+    "precio_hoy": 13999.0,
+    "precio_actual_hoy": 13999.0,
+    "diff_abs": 5500.0,
+    "diff_pct": 64.71
+  },
+  {
+    "plu": "268986",
+    "nombre": "Dulce De Batata A La Vainilla Esnaola 700g",
+    "marca": "Esnaola",
+    "categoria": "Quesos > Frescos > FIAMBRERIA > Dulces > DULCES > Batata > ALIMENTOS FRESCOS",
+    "precio_antes": 6399.0,
+    "precio_hoy": 10499.0,
+    "precio_actual_hoy": 10499.0,
+    "diff_abs": 4100.0,
+    "diff_pct": 64.07
+  },
+  {
+    "plu": "268984",
+    "nombre": "Dulce De Batata Sabor A Vainilla Y Chocolate Esnaola 700g",
+    "marca": "Esnaola",
+    "categoria": "Quesos > Frescos > FIAMBRERIA > Dulces > DULCES > Batata y Chocolate > ALIMENTOS FRESCOS",
+    "precio_antes": 6399.0,
+    "precio_hoy": 10499.0,
+    "precio_actual_hoy": 10499.0,
+    "diff_abs": 4100.0,
+    "diff_pct": 64.07
+  },
+  {
+    "plu": "481584",
+    "nombre": "Queso De Oveja Curado El Pastor Paq 150 Grm",
+    "marca": "El Pastor",
+    "categoria": "Quesos Especiales > Quesos > Frescos",
+    "precio_antes": 7999.0,
+    "precio_hoy": 12819.0,
+    "precio_actual_hoy": 12819.0,
+    "diff_abs": 4820.0,
+    "diff_pct": 60.26
+  },
+  {
+    "plu": "17702",
+    "nombre": "Jamón  Con Hueso Y Cuero De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 3999.0,
+    "precio_hoy": 6400.0,
+    "precio_actual_hoy": 6400.0,
+    "diff_abs": 2401.0,
+    "diff_pct": 60.04
+  },
+  {
+    "plu": "607753",
+    "nombre": "Trigo Candeal Pelado Granero 400g",
+    "marca": "Granero",
+    "categoria": "Trigo > Legumbres > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Almacén",
+    "precio_antes": 1499.0,
+    "precio_hoy": 2399.0,
+    "precio_actual_hoy": 2399.0,
+    "diff_abs": 900.0,
+    "diff_pct": 60.04
   }
 ]
