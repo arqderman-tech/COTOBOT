@@ -1,14 +1,14 @@
 [
   {
-    "plu": "563822",
-    "nombre": "Salsa Bbq Original Tgi Fridays 396g",
-    "marca": "Tgi Fridays",
-    "categoria": "Almacén > Aderezos y Salsas",
-    "precio_antes": 6715.0,
-    "precio_hoy": 16950.0,
-    "precio_actual_hoy": 16950.0,
-    "diff_abs": 10235.0,
-    "diff_pct": 152.42
+    "plu": "569957",
+    "nombre": "TOMATE CHERRY COMP MIX X400GR",
+    "marca": "Compostela",
+    "categoria": "Verduras > Verdura Empacada > Frutas y Verduras > Frescos",
+    "precio_antes": 2199.0,
+    "precio_hoy": 7299.0,
+    "precio_actual_hoy": 7299.0,
+    "diff_abs": 5100.0,
+    "diff_pct": 231.92
   },
   {
     "plu": "583237",
@@ -42,6 +42,28 @@
     "precio_actual_hoy": 31992.0,
     "diff_abs": 20540.0,
     "diff_pct": 105.6
+  },
+  {
+    "plu": "614538",
+    "nombre": "Lentejas De Chocolate Poema 80g",
+    "marca": "Poema",
+    "categoria": "Golosinas > Confituras > Confites > Almacén",
+    "precio_antes": 2989.13,
+    "precio_hoy": 6037.99,
+    "precio_actual_hoy": 4025.53,
+    "diff_abs": 3048.86,
+    "diff_pct": 102.0
+  },
+  {
+    "plu": "614536",
+    "nombre": "Pasas De Uva Con Chocolate Poema 80g",
+    "marca": "Poema",
+    "categoria": "Pasas de Uva > Golosinas > Confituras > Almacén",
+    "precio_antes": 2391.31,
+    "precio_hoy": 4657.99,
+    "precio_actual_hoy": 3105.48,
+    "diff_abs": 2266.68,
+    "diff_pct": 94.79
   },
   {
     "plu": "525292",
@@ -99,17 +121,6 @@
     "diff_pct": 78.58
   },
   {
-    "plu": "563827",
-    "nombre": "Salsa En Polvo Clasico Tajin 142g",
-    "marca": "Tajin",
-    "categoria": "Almacén > Aderezos y Salsas",
-    "precio_antes": 16425.0,
-    "precio_hoy": 29000.0,
-    "precio_actual_hoy": 29000.0,
-    "diff_abs": 12575.0,
-    "diff_pct": 76.56
-  },
-  {
     "plu": "481585",
     "nombre": "Queso De Mezcla Añejo Pata Vie EL PASTOR Paq 200 Grm",
     "marca": "El Pastor",
@@ -141,6 +152,17 @@
     "precio_actual_hoy": 2292.5,
     "diff_abs": 1926.0,
     "diff_pct": 72.43
+  },
+  {
+    "plu": "614537",
+    "nombre": "Garrapiñadas D/Mani Poema Paq 80 Grm",
+    "marca": "Poema",
+    "categoria": "Maní > Golosinas > Confituras > Almacén",
+    "precio_antes": 902.17,
+    "precio_hoy": 1552.99,
+    "precio_actual_hoy": 1035.38,
+    "diff_abs": 650.82,
+    "diff_pct": 72.14
   },
   {
     "plu": "514423",
@@ -196,27 +218,5 @@
     "precio_actual_hoy": 12819.0,
     "diff_abs": 4820.0,
     "diff_pct": 60.26
-  },
-  {
-    "plu": "17702",
-    "nombre": "Jamón  Con Hueso Y Cuero De Cerdo X KG",
-    "marca": "Coto",
-    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 3999.0,
-    "precio_hoy": 6400.0,
-    "precio_actual_hoy": 6400.0,
-    "diff_abs": 2401.0,
-    "diff_pct": 60.04
-  },
-  {
-    "plu": "607753",
-    "nombre": "Trigo Candeal Pelado Granero 400g",
-    "marca": "Granero",
-    "categoria": "Trigo > Legumbres > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Almacén",
-    "precio_antes": 1499.0,
-    "precio_hoy": 2399.0,
-    "precio_actual_hoy": 2399.0,
-    "diff_abs": 900.0,
-    "diff_pct": 60.04
   }
 ]

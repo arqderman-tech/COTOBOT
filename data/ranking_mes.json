@@ -1,5 +1,16 @@
 [
   {
+    "plu": "516",
+    "nombre": "Mandarina Murcot   Xkg",
+    "marca": NaN,
+    "categoria": "Mandarinas > Frutas y Verduras > Frutas > Frescos",
+    "precio_antes": 999.0,
+    "precio_hoy": 1999.0,
+    "precio_actual_hoy": 1999.0,
+    "diff_abs": 1000.0,
+    "diff_pct": 100.1
+  },
+  {
     "plu": "525292",
     "nombre": "Arroz Arborio Terrasana Paq 500 Grm",
     "marca": "Terrasana",
@@ -77,17 +88,6 @@
     "diff_pct": 63.49
   },
   {
-    "plu": "95836",
-    "nombre": "Mortadela Cañón EBRO X Kg (Por pieza)",
-    "marca": "Ebro",
-    "categoria": "Mortadela > Frescos > Fiambres",
-    "precio_antes": 9699.0,
-    "precio_hoy": 15749.0,
-    "precio_actual_hoy": 15749.0,
-    "diff_abs": 6050.0,
-    "diff_pct": 62.38
-  },
-  {
     "plu": "37751",
     "nombre": "Mortadela Feteada Ebro Xkg",
     "marca": "Ebro",
@@ -99,15 +99,15 @@
     "diff_pct": 62.38
   },
   {
-    "plu": "571007",
-    "nombre": "Vino Tinto Norton D.O.C. Malbec 750 ml",
-    "marca": "Norton",
-    "categoria": "Vinos Tintos > Vinos > Bebidas con Alcohol > Bebidas",
-    "precio_antes": 11746.0,
-    "precio_hoy": 19036.0,
-    "precio_actual_hoy": 11421.6,
-    "diff_abs": 7290.0,
-    "diff_pct": 62.06
+    "plu": "95836",
+    "nombre": "Mortadela Cañón EBRO X Kg (Por pieza)",
+    "marca": "Ebro",
+    "categoria": "Mortadela > Frescos > Fiambres",
+    "precio_antes": 9699.0,
+    "precio_hoy": 15749.0,
+    "precio_actual_hoy": 15749.0,
+    "diff_abs": 6050.0,
+    "diff_pct": 62.38
   },
   {
     "plu": "17843",
@@ -187,8 +187,8 @@
     "diff_pct": 52.75
   },
   {
-    "plu": "17696",
-    "nombre": "Paleta Con Hueso Y Cuero De Cerdo X KG",
+    "plu": "17700",
+    "nombre": "Chuleta De Paleta De Cerdo X KG",
     "marca": "Coto",
     "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
     "precio_antes": 3999.0,
@@ -198,8 +198,8 @@
     "diff_pct": 52.54
   },
   {
-    "plu": "17700",
-    "nombre": "Chuleta De Paleta De Cerdo X KG",
+    "plu": "17696",
+    "nombre": "Paleta Con Hueso Y Cuero De Cerdo X KG",
     "marca": "Coto",
     "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
     "precio_antes": 3999.0,
