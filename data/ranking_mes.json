@@ -22,10 +22,21 @@
     "diff_pct": 94.76
   },
   {
-    "plu": "502917",
-    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
+    "plu": "633501",
+    "nombre": "Jamón Cocido Lario Feteado 200g",
+    "marca": "Lario",
+    "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
+    "precio_antes": 3769.0,
+    "precio_hoy": 6935.0,
+    "precio_actual_hoy": 4160.31,
+    "diff_abs": 3166.0,
+    "diff_pct": 84.0
+  },
+  {
+    "plu": "514422",
+    "nombre": "Arroz Integral Terrasana Bsa 500 Grm",
     "marca": "Terrasana",
-    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
+    "categoria": "Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
     "precio_antes": 2499.0,
     "precio_hoy": 4499.0,
     "precio_actual_hoy": 4499.0,
@@ -33,10 +44,10 @@
     "diff_pct": 80.03
   },
   {
-    "plu": "514422",
-    "nombre": "Arroz Integral Terrasana Bsa 500 Grm",
+    "plu": "502917",
+    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
     "marca": "Terrasana",
-    "categoria": "Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
+    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
     "precio_antes": 2499.0,
     "precio_hoy": 4499.0,
     "precio_actual_hoy": 4499.0,
@@ -53,6 +64,17 @@
     "precio_actual_hoy": 8899.0,
     "diff_abs": 3900.0,
     "diff_pct": 78.02
+  },
+  {
+    "plu": "13343",
+    "nombre": "Jamon Cocido Feteado Lario X 150 Grm",
+    "marca": "Lario",
+    "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
+    "precio_antes": 3019.0,
+    "precio_hoy": 5289.0,
+    "precio_actual_hoy": 3172.87,
+    "diff_abs": 2270.0,
+    "diff_pct": 75.19
   },
   {
     "plu": "17577",
@@ -75,6 +97,39 @@
     "precio_actual_hoy": 4699.0,
     "diff_abs": 1900.0,
     "diff_pct": 67.88
+  },
+  {
+    "plu": "268985",
+    "nombre": "Dulce De Membrillo Esnaola 700g",
+    "marca": "Esnaola",
+    "categoria": "Quesos > Membrillo > Frescos > FIAMBRERIA > Dulces > DULCES > ALIMENTOS FRESCOS",
+    "precio_antes": 8499.0,
+    "precio_hoy": 13999.0,
+    "precio_actual_hoy": 13999.0,
+    "diff_abs": 5500.0,
+    "diff_pct": 64.71
+  },
+  {
+    "plu": "268984",
+    "nombre": "Dulce De Batata Sabor A Vainilla Y Chocolate Esnaola 700g",
+    "marca": "Esnaola",
+    "categoria": "Quesos > Frescos > FIAMBRERIA > Dulces > DULCES > Batata y Chocolate > ALIMENTOS FRESCOS",
+    "precio_antes": 6399.0,
+    "precio_hoy": 10499.0,
+    "precio_actual_hoy": 10499.0,
+    "diff_abs": 4100.0,
+    "diff_pct": 64.07
+  },
+  {
+    "plu": "268986",
+    "nombre": "Dulce De Batata A La Vainilla Esnaola 700g",
+    "marca": "Esnaola",
+    "categoria": "Quesos > Frescos > FIAMBRERIA > Dulces > DULCES > Batata > ALIMENTOS FRESCOS",
+    "precio_antes": 6399.0,
+    "precio_hoy": 10499.0,
+    "precio_actual_hoy": 10499.0,
+    "diff_abs": 4100.0,
+    "diff_pct": 64.07
   },
   {
     "plu": "522386",
@@ -132,17 +187,6 @@
     "diff_pct": 60.06
   },
   {
-    "plu": "17702",
-    "nombre": "Jamón  Con Hueso Y Cuero De Cerdo X KG",
-    "marca": "Coto",
-    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 3999.0,
-    "precio_hoy": 6400.0,
-    "precio_actual_hoy": 6400.0,
-    "diff_abs": 2401.0,
-    "diff_pct": 60.04
-  },
-  {
     "plu": "17414",
     "nombre": "Chuleta De Jamón De Cerdo X KG",
     "marca": "Coto",
@@ -154,69 +198,25 @@
     "diff_pct": 60.04
   },
   {
-    "plu": "12032",
-    "nombre": "Jamón Crudo Feteado El Pozo X Kg",
-    "marca": "El Pozo",
-    "categoria": "Jamón Crudo > Jamón > Frescos > Fiambres",
-    "precio_antes": 45499.0,
-    "precio_hoy": 69999.0,
-    "precio_actual_hoy": 69999.0,
-    "diff_abs": 24500.0,
-    "diff_pct": 53.85
-  },
-  {
-    "plu": "35170",
-    "nombre": "Fiamb.D/Cerdo Feteado Primera Marc Xkg",
-    "marca": "Primera Marca",
-    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
-    "precio_antes": 8189.0,
-    "precio_hoy": 12509.0,
-    "precio_actual_hoy": 12509.0,
-    "diff_abs": 4320.0,
-    "diff_pct": 52.75
-  },
-  {
-    "plu": "35169",
-    "nombre": "Fiambre De Cerdo La Octava x Kg (Por pieza)",
-    "marca": "Primera Marca",
-    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
-    "precio_antes": 8189.0,
-    "precio_hoy": 12509.0,
-    "precio_actual_hoy": 12509.0,
-    "diff_abs": 4320.0,
-    "diff_pct": 52.75
-  },
-  {
-    "plu": "17700",
-    "nombre": "Chuleta De Paleta De Cerdo X KG",
+    "plu": "17702",
+    "nombre": "Jamón  Con Hueso Y Cuero De Cerdo X KG",
     "marca": "Coto",
     "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
     "precio_antes": 3999.0,
-    "precio_hoy": 6100.0,
-    "precio_actual_hoy": 6100.0,
-    "diff_abs": 2101.0,
-    "diff_pct": 52.54
+    "precio_hoy": 6400.0,
+    "precio_actual_hoy": 6400.0,
+    "diff_abs": 2401.0,
+    "diff_pct": 60.04
   },
   {
-    "plu": "17696",
-    "nombre": "Paleta Con Hueso Y Cuero De Cerdo X KG",
-    "marca": "Coto",
-    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 3999.0,
-    "precio_hoy": 6100.0,
-    "precio_actual_hoy": 6100.0,
-    "diff_abs": 2101.0,
-    "diff_pct": 52.54
-  },
-  {
-    "plu": "30401",
-    "nombre": "Arandano Bja 125 Gr",
-    "marca": NaN,
-    "categoria": "Frutas y Verduras > Frutas > Frescos > Arándanos",
-    "precio_antes": 2299.0,
-    "precio_hoy": 3499.0,
-    "precio_actual_hoy": 3499.0,
-    "diff_abs": 1200.0,
-    "diff_pct": 52.2
+    "plu": "495891",
+    "nombre": "Bolitas Dulce Nikitos Paq 80 Grm",
+    "marca": "Nikitos",
+    "categoria": "Verduras > Frutas y Verduras > Frescos",
+    "precio_antes": 749.0,
+    "precio_hoy": 1159.0,
+    "precio_actual_hoy": 1159.0,
+    "diff_abs": 410.0,
+    "diff_pct": 54.74
   }
 ]
