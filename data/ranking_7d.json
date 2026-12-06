@@ -165,6 +165,17 @@
     "diff_pct": 60.26
   },
   {
+    "plu": "17414",
+    "nombre": "Chuleta De Jamón De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 3999.0,
+    "precio_hoy": 6400.0,
+    "precio_actual_hoy": 6400.0,
+    "diff_abs": 2401.0,
+    "diff_pct": 60.04
+  },
+  {
     "plu": "607753",
     "nombre": "Trigo Candeal Pelado Granero 400g",
     "marca": "Granero",
@@ -187,15 +198,15 @@
     "diff_pct": 60.04
   },
   {
-    "plu": "17414",
-    "nombre": "Chuleta De Jamón De Cerdo X KG",
-    "marca": "Coto",
-    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 3999.0,
-    "precio_hoy": 6400.0,
-    "precio_actual_hoy": 6400.0,
-    "diff_abs": 2401.0,
-    "diff_pct": 60.04
+    "plu": "18804",
+    "nombre": "Queso Cremoso Horma Puyehue X Kg",
+    "marca": "Puyehue",
+    "categoria": "Quesos Blandos > Quesos > Queso Cremoso > Frescos",
+    "precio_antes": 9299.0,
+    "precio_hoy": 14399.0,
+    "precio_actual_hoy": 14399.0,
+    "diff_abs": 5100.0,
+    "diff_pct": 54.84
   },
   {
     "plu": "671",
@@ -207,16 +218,5 @@
     "precio_actual_hoy": 5999.0,
     "diff_abs": 2100.0,
     "diff_pct": 53.86
-  },
-  {
-    "plu": "251875",
-    "nombre": "Leche Larga Vida Entera Ua Clasica 3% LA SERENISIMA 1l",
-    "marca": "La Serenisima",
-    "categoria": "Lácteos > Leches Larga Vida > Leches Enteras > Leches > Frescos",
-    "precio_antes": 1970.0,
-    "precio_hoy": 3030.0,
-    "precio_actual_hoy": 3030.0,
-    "diff_abs": 1060.0,
-    "diff_pct": 53.81
   }
 ]
