@@ -1,27 +1,5 @@
 [
   {
-    "plu": "648",
-    "nombre": "Lechuga Capuchina X Kg",
-    "marca": "Nuestras Verduras",
-    "categoria": "Verduras de Hoja > Verduras > Lechuga > Frutas y Verduras > Frescos",
-    "precio_antes": 2299.0,
-    "precio_hoy": 5999.0,
-    "precio_actual_hoy": 5999.0,
-    "diff_abs": 3700.0,
-    "diff_pct": 160.94
-  },
-  {
-    "plu": "29",
-    "nombre": "Higado X KG",
-    "marca": "Coto",
-    "categoria": "Menudencias > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
-    "precio_antes": 2099.0,
-    "precio_hoy": 4000.0,
-    "precio_actual_hoy": 4000.0,
-    "diff_abs": 1901.0,
-    "diff_pct": 90.57
-  },
-  {
     "plu": "590071",
     "nombre": "Salmon Rosado Ahumado Con Pimienta Latitude 45 113g",
     "marca": "Latitude 45",
@@ -77,6 +55,17 @@
     "diff_pct": 50.01
   },
   {
+    "plu": "34896",
+    "nombre": "Fiamb.D/Cerdo Feteado Campo Austra Xkg",
+    "marca": "Campo Austral",
+    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
+    "precio_antes": 11529.0,
+    "precio_hoy": 16965.0,
+    "precio_actual_hoy": 16965.0,
+    "diff_abs": 5436.0,
+    "diff_pct": 47.15
+  },
+  {
     "plu": "126",
     "nombre": "Fiambre De Cerdo CAMPO AUSTRAL X Kg (Por pieza)",
     "marca": "Campo Austral",
@@ -88,15 +77,15 @@
     "diff_pct": 47.15
   },
   {
-    "plu": "34896",
-    "nombre": "Fiamb.D/Cerdo Feteado Campo Austra Xkg",
-    "marca": "Campo Austral",
-    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
-    "precio_antes": 11529.0,
-    "precio_hoy": 16965.0,
-    "precio_actual_hoy": 16965.0,
-    "diff_abs": 5436.0,
-    "diff_pct": 47.15
+    "plu": "949",
+    "nombre": "Salchichón Primavera EBRO X Kg (Por pieza)",
+    "marca": "Ebro",
+    "categoria": "Salchichón > Frescos > Fiambres",
+    "precio_antes": 8509.0,
+    "precio_hoy": 12159.0,
+    "precio_actual_hoy": 12159.0,
+    "diff_abs": 3650.0,
+    "diff_pct": 42.9
   },
   {
     "plu": "34891",
@@ -123,17 +112,6 @@
   {
     "plu": "954",
     "nombre": "Salchichón Con Jamón EBRO X Kg (Por pieza)",
-    "marca": "Ebro",
-    "categoria": "Salchichón > Frescos > Fiambres",
-    "precio_antes": 8509.0,
-    "precio_hoy": 12159.0,
-    "precio_actual_hoy": 12159.0,
-    "diff_abs": 3650.0,
-    "diff_pct": 42.9
-  },
-  {
-    "plu": "949",
-    "nombre": "Salchichón Primavera EBRO X Kg (Por pieza)",
     "marca": "Ebro",
     "categoria": "Salchichón > Frescos > Fiambres",
     "precio_antes": 8509.0,
@@ -207,6 +185,28 @@
     "precio_actual_hoy": 31999.2,
     "diff_abs": 10009.0,
     "diff_pct": 33.37
+  },
+  {
+    "plu": "17705",
+    "nombre": "Nalga  De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 8999.0,
+    "precio_hoy": 12000.0,
+    "precio_actual_hoy": 12000.0,
+    "diff_abs": 3001.0,
+    "diff_pct": 33.35
+  },
+  {
+    "plu": "17703",
+    "nombre": "Bola De Lomo  De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 8999.0,
+    "precio_hoy": 12000.0,
+    "precio_actual_hoy": 12000.0,
+    "diff_abs": 3001.0,
+    "diff_pct": 33.35
   },
   {
     "plu": "17726",
