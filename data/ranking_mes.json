@@ -1,5 +1,27 @@
 [
   {
+    "plu": "648",
+    "nombre": "Lechuga Capuchina X Kg",
+    "marca": "Nuestras Verduras",
+    "categoria": "Verduras de Hoja > Verduras > Lechuga > Frutas y Verduras > Frescos",
+    "precio_antes": 2299.0,
+    "precio_hoy": 5999.0,
+    "precio_actual_hoy": 5999.0,
+    "diff_abs": 3700.0,
+    "diff_pct": 160.94
+  },
+  {
+    "plu": "17859",
+    "nombre": "Mejillon Pelado Cocido Chileno Congelado X Kg\r\n",
+    "marca": "Nuestra Pescaderia",
+    "categoria": "Pescaderia > Mariscos > Congelados",
+    "precio_antes": 9990.0,
+    "precio_hoy": 23999.0,
+    "precio_actual_hoy": 19199.2,
+    "diff_abs": 14009.0,
+    "diff_pct": 140.23
+  },
+  {
     "plu": "516",
     "nombre": "Mandarina Murcot   Xkg",
     "marca": NaN,
@@ -132,6 +154,28 @@
     "diff_pct": 66.76
   },
   {
+    "plu": "485660",
+    "nombre": "Curry Dicomere Dicomere Bol 50 Grm",
+    "marca": "Dicomere",
+    "categoria": "Especias > Condimento en Polvo > Almacén",
+    "precio_antes": 839.0,
+    "precio_hoy": 1399.0,
+    "precio_actual_hoy": 1399.0,
+    "diff_abs": 560.0,
+    "diff_pct": 66.75
+  },
+  {
+    "plu": "548840",
+    "nombre": "Pimenton Ahumado Dicomere 50 Grm",
+    "marca": "Dicomere",
+    "categoria": "Especias > Condimento en Polvo > Almacén",
+    "precio_antes": 839.0,
+    "precio_hoy": 1399.0,
+    "precio_actual_hoy": 1399.0,
+    "diff_abs": 560.0,
+    "diff_pct": 66.75
+  },
+  {
     "plu": "485650",
     "nombre": "Adobo Para Pizza Dicomere 50 Gr",
     "marca": "Dicomere",
@@ -143,8 +187,8 @@
     "diff_pct": 66.75
   },
   {
-    "plu": "548840",
-    "nombre": "Pimenton Ahumado Dicomere 50 Grm",
+    "plu": "485656",
+    "nombre": "Pimenton Ext. Dicomere Dicomere Bol 50 Grm",
     "marca": "Dicomere",
     "categoria": "Especias > Condimento en Polvo > Almacén",
     "precio_antes": 839.0,
@@ -165,54 +209,10 @@
     "diff_pct": 66.75
   },
   {
-    "plu": "485660",
-    "nombre": "Curry Dicomere Dicomere Bol 50 Grm",
-    "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Polvo > Almacén",
-    "precio_antes": 839.0,
-    "precio_hoy": 1399.0,
-    "precio_actual_hoy": 1399.0,
-    "diff_abs": 560.0,
-    "diff_pct": 66.75
-  },
-  {
-    "plu": "485656",
-    "nombre": "Pimenton Ext. Dicomere Dicomere Bol 50 Grm",
-    "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Polvo > Almacén",
-    "precio_antes": 839.0,
-    "precio_hoy": 1399.0,
-    "precio_actual_hoy": 1399.0,
-    "diff_abs": 560.0,
-    "diff_pct": 66.75
-  },
-  {
     "plu": "548842",
     "nombre": "Ajo Granulado Dicomere 50 Grm",
     "marca": "Dicomere",
     "categoria": "Especias > Condimento en Grano > Almacén",
-    "precio_antes": 899.0,
-    "precio_hoy": 1499.0,
-    "precio_actual_hoy": 1499.0,
-    "diff_abs": 600.0,
-    "diff_pct": 66.74
-  },
-  {
-    "plu": "549365",
-    "nombre": "Pesto Dicomere 30 Grm",
-    "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Polvo > Almacén",
-    "precio_antes": 899.0,
-    "precio_hoy": 1499.0,
-    "precio_actual_hoy": 1499.0,
-    "diff_abs": 600.0,
-    "diff_pct": 66.74
-  },
-  {
-    "plu": "485652",
-    "nombre": "Aji Molido Dicomere 50 Gr",
-    "marca": "Dicomere",
-    "categoria": "Triturados > Especias > Almacén",
     "precio_antes": 899.0,
     "precio_hoy": 1499.0,
     "precio_actual_hoy": 1499.0,
