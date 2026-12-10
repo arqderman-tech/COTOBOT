@@ -1,16 +1,5 @@
 [
   {
-    "plu": "17859",
-    "nombre": "Mejillon Pelado Cocido Chileno Congelado X Kg\r\n",
-    "marca": "Nuestra Pescaderia",
-    "categoria": "Pescaderia > Mariscos > Congelados",
-    "precio_antes": 9990.0,
-    "precio_hoy": 23999.0,
-    "precio_actual_hoy": 19199.2,
-    "diff_abs": 14009.0,
-    "diff_pct": 140.23
-  },
-  {
     "plu": "516",
     "nombre": "Mandarina Murcot   Xkg",
     "marca": NaN,
@@ -44,17 +33,6 @@
     "diff_pct": 87.54
   },
   {
-    "plu": "502917",
-    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
-    "marca": "Terrasana",
-    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
-    "precio_antes": 2499.0,
-    "precio_hoy": 4499.0,
-    "precio_actual_hoy": 4499.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 80.03
-  },
-  {
     "plu": "514422",
     "nombre": "Arroz Integral Terrasana Bsa 500 Grm",
     "marca": "Terrasana",
@@ -66,15 +44,15 @@
     "diff_pct": 80.03
   },
   {
-    "plu": "42215",
-    "nombre": "Pata Muslo Sin Piel X Kg Congelados",
-    "marca": "Coto",
-    "categoria": "por Kg > Pollo Trozado Congelado > Pata Muslo sin Piel > Frescos > Aves",
-    "precio_antes": 4999.0,
-    "precio_hoy": 8899.0,
-    "precio_actual_hoy": 8899.0,
-    "diff_abs": 3900.0,
-    "diff_pct": 78.02
+    "plu": "502917",
+    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
+    "marca": "Terrasana",
+    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
+    "precio_antes": 2499.0,
+    "precio_hoy": 4499.0,
+    "precio_actual_hoy": 4499.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 80.03
   },
   {
     "plu": "564525",
@@ -88,6 +66,39 @@
     "diff_pct": 73.35
   },
   {
+    "plu": "17703",
+    "nombre": "Bola De Lomo  De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 6999.0,
+    "precio_hoy": 12000.0,
+    "precio_actual_hoy": 12000.0,
+    "diff_abs": 5001.0,
+    "diff_pct": 71.45
+  },
+  {
+    "plu": "17726",
+    "nombre": "Cuadrada De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 6999.0,
+    "precio_hoy": 12000.0,
+    "precio_actual_hoy": 12000.0,
+    "diff_abs": 5001.0,
+    "diff_pct": 71.45
+  },
+  {
+    "plu": "17705",
+    "nombre": "Nalga  De Cerdo X KG",
+    "marca": "Coto",
+    "categoria": "Porcinos > Frescos > Carniceria > Carnes > CARNICERIA > CARNES > ALIMENTOS FRESCOS",
+    "precio_antes": 6999.0,
+    "precio_hoy": 12000.0,
+    "precio_actual_hoy": 12000.0,
+    "diff_abs": 5001.0,
+    "diff_pct": 71.45
+  },
+  {
     "plu": "17577",
     "nombre": "Uva Blanca importada x Kg",
     "marca": NaN,
@@ -97,17 +108,6 @@
     "precio_actual_hoy": 16999.0,
     "diff_abs": 7000.0,
     "diff_pct": 70.01
-  },
-  {
-    "plu": "514423",
-    "nombre": "Arroz Yamaní Terrasana Bsa 500 Grm",
-    "marca": "Terrasana",
-    "categoria": "Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
-    "precio_antes": 2799.0,
-    "precio_hoy": 4699.0,
-    "precio_actual_hoy": 4699.0,
-    "diff_abs": 1900.0,
-    "diff_pct": 67.88
   },
   {
     "plu": "548921",
@@ -143,8 +143,30 @@
     "diff_pct": 66.76
   },
   {
+    "plu": "585831",
+    "nombre": "Coco Rallado Sin Gluten Dicomere 50g",
+    "marca": "Dicomere",
+    "categoria": "Repostería > Polvo para Postres y Reposteria > Elaboración > Almacén",
+    "precio_antes": 839.0,
+    "precio_hoy": 1399.0,
+    "precio_actual_hoy": 1399.0,
+    "diff_abs": 560.0,
+    "diff_pct": 66.75
+  },
+  {
     "plu": "485656",
     "nombre": "Pimenton Ext. Dicomere Dicomere Bol 50 Grm",
+    "marca": "Dicomere",
+    "categoria": "Especias > Condimento en Polvo > Almacén",
+    "precio_antes": 839.0,
+    "precio_hoy": 1399.0,
+    "precio_actual_hoy": 1399.0,
+    "diff_abs": 560.0,
+    "diff_pct": 66.75
+  },
+  {
+    "plu": "548840",
+    "nombre": "Pimenton Ahumado Dicomere 50 Grm",
     "marca": "Dicomere",
     "categoria": "Especias > Condimento en Polvo > Almacén",
     "precio_antes": 839.0,
@@ -176,26 +198,15 @@
     "diff_pct": 66.75
   },
   {
-    "plu": "548840",
-    "nombre": "Pimenton Ahumado Dicomere 50 Grm",
+    "plu": "548842",
+    "nombre": "Ajo Granulado Dicomere 50 Grm",
     "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Polvo > Almacén",
-    "precio_antes": 839.0,
-    "precio_hoy": 1399.0,
-    "precio_actual_hoy": 1399.0,
-    "diff_abs": 560.0,
-    "diff_pct": 66.75
-  },
-  {
-    "plu": "585831",
-    "nombre": "Coco Rallado Sin Gluten Dicomere 50g",
-    "marca": "Dicomere",
-    "categoria": "Repostería > Polvo para Postres y Reposteria > Elaboración > Almacén",
-    "precio_antes": 839.0,
-    "precio_hoy": 1399.0,
-    "precio_actual_hoy": 1399.0,
-    "diff_abs": 560.0,
-    "diff_pct": 66.75
+    "categoria": "Especias > Condimento en Grano > Almacén",
+    "precio_antes": 899.0,
+    "precio_hoy": 1499.0,
+    "precio_actual_hoy": 1499.0,
+    "diff_abs": 600.0,
+    "diff_pct": 66.74
   },
   {
     "plu": "549365",
@@ -206,17 +217,6 @@
     "precio_hoy": 1499.0,
     "precio_actual_hoy": 1499.0,
     "diff_abs": 600.0,
-    "diff_pct": 66.74
-  },
-  {
-    "plu": "485651",
-    "nombre": "Chimichurri Dicomere Dicomere Bol 50 Grm",
-    "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Hojas > Almacén",
-    "precio_antes": 959.0,
-    "precio_hoy": 1599.0,
-    "precio_actual_hoy": 1599.0,
-    "diff_abs": 640.0,
     "diff_pct": 66.74
   }
 ]
