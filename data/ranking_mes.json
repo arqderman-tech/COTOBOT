@@ -22,17 +22,6 @@
     "diff_pct": 94.76
   },
   {
-    "plu": "543420",
-    "nombre": "Fécula De Mandioca Dicomere 450 Grm",
-    "marca": "Dicomere",
-    "categoria": "Sémola > Harinas > Frutas y Verduras > Frescos > Dietetica > Almacén",
-    "precio_antes": 1999.0,
-    "precio_hoy": 3749.0,
-    "precio_actual_hoy": 3749.0,
-    "diff_abs": 1750.0,
-    "diff_pct": 87.54
-  },
-  {
     "plu": "514422",
     "nombre": "Arroz Integral Terrasana Bsa 500 Grm",
     "marca": "Terrasana",
@@ -53,17 +42,6 @@
     "precio_actual_hoy": 4499.0,
     "diff_abs": 2000.0,
     "diff_pct": 80.03
-  },
-  {
-    "plu": "564525",
-    "nombre": "Cacao Amargo En Polvo Dicomere 200g",
-    "marca": "Dicomere",
-    "categoria": "Infusiones > Frutas y Verduras > Frescos > Dietetica > Cacao en Polvo > Almacén",
-    "precio_antes": 4499.0,
-    "precio_hoy": 7799.0,
-    "precio_actual_hoy": 7799.0,
-    "diff_abs": 3300.0,
-    "diff_pct": 73.35
   },
   {
     "plu": "17703",
@@ -105,9 +83,20 @@
     "categoria": "Uvas > Frutas y Verduras > Frutas > Frescos",
     "precio_antes": 9999.0,
     "precio_hoy": 16999.0,
-    "precio_actual_hoy": 16999.0,
+    "precio_actual_hoy": 14449.15,
     "diff_abs": 7000.0,
     "diff_pct": 70.01
+  },
+  {
+    "plu": "514423",
+    "nombre": "Arroz Yamaní Terrasana Bsa 500 Grm",
+    "marca": "Terrasana",
+    "categoria": "Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
+    "precio_antes": 2799.0,
+    "precio_hoy": 4699.0,
+    "precio_actual_hoy": 4699.0,
+    "diff_abs": 1900.0,
+    "diff_pct": 67.88
   },
   {
     "plu": "548921",
@@ -143,28 +132,6 @@
     "diff_pct": 66.76
   },
   {
-    "plu": "585831",
-    "nombre": "Coco Rallado Sin Gluten Dicomere 50g",
-    "marca": "Dicomere",
-    "categoria": "Repostería > Polvo para Postres y Reposteria > Elaboración > Almacén",
-    "precio_antes": 839.0,
-    "precio_hoy": 1399.0,
-    "precio_actual_hoy": 1399.0,
-    "diff_abs": 560.0,
-    "diff_pct": 66.75
-  },
-  {
-    "plu": "485656",
-    "nombre": "Pimenton Ext. Dicomere Dicomere Bol 50 Grm",
-    "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Polvo > Almacén",
-    "precio_antes": 839.0,
-    "precio_hoy": 1399.0,
-    "precio_actual_hoy": 1399.0,
-    "diff_abs": 560.0,
-    "diff_pct": 66.75
-  },
-  {
     "plu": "548840",
     "nombre": "Pimenton Ahumado Dicomere 50 Grm",
     "marca": "Dicomere",
@@ -198,6 +165,28 @@
     "diff_pct": 66.75
   },
   {
+    "plu": "585831",
+    "nombre": "Coco Rallado Sin Gluten Dicomere 50g",
+    "marca": "Dicomere",
+    "categoria": "Repostería > Polvo para Postres y Reposteria > Elaboración > Almacén",
+    "precio_antes": 839.0,
+    "precio_hoy": 1399.0,
+    "precio_actual_hoy": 1399.0,
+    "diff_abs": 560.0,
+    "diff_pct": 66.75
+  },
+  {
+    "plu": "485656",
+    "nombre": "Pimenton Ext. Dicomere Dicomere Bol 50 Grm",
+    "marca": "Dicomere",
+    "categoria": "Especias > Condimento en Polvo > Almacén",
+    "precio_antes": 839.0,
+    "precio_hoy": 1399.0,
+    "precio_actual_hoy": 1399.0,
+    "diff_abs": 560.0,
+    "diff_pct": 66.75
+  },
+  {
     "plu": "548842",
     "nombre": "Ajo Granulado Dicomere 50 Grm",
     "marca": "Dicomere",
@@ -209,10 +198,21 @@
     "diff_pct": 66.74
   },
   {
-    "plu": "549365",
-    "nombre": "Pesto Dicomere 30 Grm",
+    "plu": "485651",
+    "nombre": "Chimichurri Dicomere Dicomere Bol 50 Grm",
     "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Polvo > Almacén",
+    "categoria": "Especias > Condimento en Hojas > Almacén",
+    "precio_antes": 959.0,
+    "precio_hoy": 1599.0,
+    "precio_actual_hoy": 1599.0,
+    "diff_abs": 640.0,
+    "diff_pct": 66.74
+  },
+  {
+    "plu": "485652",
+    "nombre": "Aji Molido Dicomere 50 Gr",
+    "marca": "Dicomere",
+    "categoria": "Triturados > Especias > Almacén",
     "precio_antes": 899.0,
     "precio_hoy": 1499.0,
     "precio_actual_hoy": 1499.0,
