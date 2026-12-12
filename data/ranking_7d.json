@@ -1,40 +1,18 @@
 [
   {
-    "plu": "45656",
-    "nombre": "Pionono Torre Imperial Coto X Kg",
-    "marca": "Coto",
-    "categoria": "X Kg > Rotisería > Frescos > Comidas Elaboradas",
-    "precio_antes": 700.0,
-    "precio_hoy": 16499.0,
-    "precio_actual_hoy": 16499.0,
-    "diff_abs": 15799.0,
-    "diff_pct": 2257.0
+    "plu": "521599",
+    "nombre": "Salmon Rosado Porcion Latitud 45 Env 113 Grm",
+    "marca": "Latitud 45",
+    "categoria": "Pescaderia > Frescos > Entero Eviscerado",
+    "precio_antes": 4999.0,
+    "precio_hoy": 12999.0,
+    "precio_actual_hoy": 10399.2,
+    "diff_abs": 8000.0,
+    "diff_pct": 160.03
   },
   {
-    "plu": "484195",
-    "nombre": "Queso Petit Tipo Blackambe Piedras Blancas 150 Grm",
-    "marca": "Piedras Blancas",
-    "categoria": "Quesos Especiales > Quesos > Frescos > Duros",
-    "precio_antes": 1159.0,
-    "precio_hoy": 14899.0,
-    "precio_actual_hoy": 14899.0,
-    "diff_abs": 13740.0,
-    "diff_pct": 1185.5
-  },
-  {
-    "plu": "484191",
-    "nombre": "Queso Brie . Piedras Bla Paq 160 Grm",
-    "marca": "Cabaña Piedras Blancas",
-    "categoria": "Sin Tacc > Quesos Especiales > Quesos > Frescos",
-    "precio_antes": 4719.0,
-    "precio_hoy": 11599.0,
-    "precio_actual_hoy": 11599.0,
-    "diff_abs": 6880.0,
-    "diff_pct": 145.79
-  },
-  {
-    "plu": "535401",
-    "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
+    "plu": "535400",
+    "nombre": "Postre De Chocolate Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -55,8 +33,8 @@
     "diff_pct": 90.09
   },
   {
-    "plu": "535400",
-    "nombre": "Postre De Chocolate Ilolay 120 Grm",
+    "plu": "535401",
+    "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -64,6 +42,17 @@
     "precio_actual_hoy": 1899.0,
     "diff_abs": 900.0,
     "diff_pct": 90.09
+  },
+  {
+    "plu": "709",
+    "nombre": "Pimiento Amarillo   Xkg   ",
+    "marca": NaN,
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 3799.0,
+    "precio_hoy": 6999.0,
+    "precio_actual_hoy": 6999.0,
+    "diff_abs": 3200.0,
+    "diff_pct": 84.23
   },
   {
     "plu": "590071",
@@ -77,26 +66,37 @@
     "diff_pct": 75.01
   },
   {
-    "plu": "709",
-    "nombre": "Pimiento Amarillo   Xkg   ",
-    "marca": NaN,
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
-    "precio_antes": 3799.0,
-    "precio_hoy": 6499.0,
-    "precio_actual_hoy": 6499.0,
-    "diff_abs": 2700.0,
-    "diff_pct": 71.07
+    "plu": "35090",
+    "nombre": "Choclo Especial X Kg   Xkg",
+    "marca": "Cosecha Criolla",
+    "categoria": "Verduras > Hortalizas > Frutas y Verduras > Frescos > Choclos",
+    "precio_antes": 2499.0,
+    "precio_hoy": 4299.0,
+    "precio_actual_hoy": 4299.0,
+    "diff_abs": 1800.0,
+    "diff_pct": 72.03
   },
   {
-    "plu": "47978",
-    "nombre": "Pernil De Cerdo Relleno COTO X Kg",
+    "plu": "13965",
+    "nombre": "Pimiento Amarillo Especial X 1 Kgm",
     "marca": "Coto",
-    "categoria": "X Kg > Rotisería > Frescos > Comidas Elaboradas",
-    "precio_antes": 25999.0,
-    "precio_hoy": 43999.0,
-    "precio_actual_hoy": 43999.0,
-    "diff_abs": 18000.0,
-    "diff_pct": 69.23
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 4799.0,
+    "precio_hoy": 7999.0,
+    "precio_actual_hoy": 7999.0,
+    "diff_abs": 3200.0,
+    "diff_pct": 66.68
+  },
+  {
+    "plu": "614",
+    "nombre": "Choclo Amarillo   Xkg",
+    "marca": NaN,
+    "categoria": "Verduras > Hortalizas > Frutas y Verduras > Frescos > Choclos",
+    "precio_antes": 1999.0,
+    "precio_hoy": 3299.0,
+    "precio_actual_hoy": 3299.0,
+    "diff_abs": 1300.0,
+    "diff_pct": 65.03
   },
   {
     "plu": "47601",
@@ -110,15 +110,15 @@
     "diff_pct": 64.29
   },
   {
-    "plu": "35090",
-    "nombre": "Choclo Especial X Kg   Xkg",
-    "marca": "Cosecha Criolla",
-    "categoria": "Verduras > Hortalizas > Frutas y Verduras > Frescos > Choclos",
-    "precio_antes": 2499.0,
-    "precio_hoy": 3999.0,
-    "precio_actual_hoy": 3999.0,
-    "diff_abs": 1500.0,
-    "diff_pct": 60.02
+    "plu": "495917",
+    "nombre": "Pizzitos Jamón Y Queso Nikitos Paq 80 Grm",
+    "marca": "Nikitos",
+    "categoria": "Verduras > Frutas y Verduras > Frescos",
+    "precio_antes": 749.0,
+    "precio_hoy": 1159.0,
+    "precio_actual_hoy": 1159.0,
+    "diff_abs": 410.0,
+    "diff_pct": 54.74
   },
   {
     "plu": "15862",
@@ -143,17 +143,6 @@
     "diff_pct": 53.87
   },
   {
-    "plu": "65581",
-    "nombre": "Lechón Arrollado Rotisería",
-    "marca": "Coto",
-    "categoria": "X Kg > Rotisería > Frescos > Comidas Elaboradas",
-    "precio_antes": 42999.0,
-    "precio_hoy": 65999.0,
-    "precio_actual_hoy": 65999.0,
-    "diff_abs": 23000.0,
-    "diff_pct": 53.49
-  },
-  {
     "plu": "17859",
     "nombre": "Mejillon Pelado Cocido Chileno Congelado X Kg\r\n",
     "marca": "Nuestra Pescaderia",
@@ -165,50 +154,6 @@
     "diff_pct": 50.09
   },
   {
-    "plu": "590246",
-    "nombre": "Talitas Queso Cristal Paq 100 Grm",
-    "marca": "Cristal",
-    "categoria": "Panaderia > Galletas, Tostadas y Grisines > Galletas y Grisines > Fajitas > Almacén",
-    "precio_antes": 999.0,
-    "precio_hoy": 1499.0,
-    "precio_actual_hoy": 1499.0,
-    "diff_abs": 500.0,
-    "diff_pct": 50.05
-  },
-  {
-    "plu": "590242",
-    "nombre": "Talitas Pizza Cristal100g",
-    "marca": "Cristal",
-    "categoria": "Talitas y Marineras > Talitas > Panaderia Propia > Panaderia > Almacén",
-    "precio_antes": 999.0,
-    "precio_hoy": 1499.0,
-    "precio_actual_hoy": 1499.0,
-    "diff_abs": 500.0,
-    "diff_pct": 50.05
-  },
-  {
-    "plu": "590244",
-    "nombre": "Talitas Clásicas Cristal 100g",
-    "marca": "Cristal",
-    "categoria": "Panaderia > Galletas, Tostadas y Grisines > Galletas y Grisines > Fajitas > Almacén",
-    "precio_antes": 999.0,
-    "precio_hoy": 1499.0,
-    "precio_actual_hoy": 1499.0,
-    "diff_abs": 500.0,
-    "diff_pct": 50.05
-  },
-  {
-    "plu": "614",
-    "nombre": "Choclo Amarillo   Xkg",
-    "marca": NaN,
-    "categoria": "Verduras > Hortalizas > Frutas y Verduras > Frescos > Choclos",
-    "precio_antes": 1999.0,
-    "precio_hoy": 2999.0,
-    "precio_actual_hoy": 2999.0,
-    "diff_abs": 1000.0,
-    "diff_pct": 50.03
-  },
-  {
     "plu": "42218",
     "nombre": "Pechuga Con Piel X Kg Congelados",
     "marca": "Coto",
@@ -218,5 +163,60 @@
     "precio_actual_hoy": 11999.0,
     "diff_abs": 4000.0,
     "diff_pct": 50.01
+  },
+  {
+    "plu": "34896",
+    "nombre": "Fiamb.D/Cerdo Feteado Campo Austra Xkg",
+    "marca": "Campo Austral",
+    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
+    "precio_antes": 11529.0,
+    "precio_hoy": 16965.0,
+    "precio_actual_hoy": 16965.0,
+    "diff_abs": 5436.0,
+    "diff_pct": 47.15
+  },
+  {
+    "plu": "126",
+    "nombre": "Fiambre De Cerdo CAMPO AUSTRAL X Kg (Por pieza)",
+    "marca": "Campo Austral",
+    "categoria": "JAMON Y PALETA COCIDA > Frescos > Fiambres > Fiambre de Cerdo > FIAMBRES > FIAMBRERIA > ALIMENTOS FRESCOS",
+    "precio_antes": 11529.0,
+    "precio_hoy": 16965.0,
+    "precio_actual_hoy": 16965.0,
+    "diff_abs": 5436.0,
+    "diff_pct": 47.15
+  },
+  {
+    "plu": "18825",
+    "nombre": "Queso Gouda Horma Puyehue X Kg",
+    "marca": "Puyehue",
+    "categoria": "Quesos > Queso Semiduro > Gouda > Frescos",
+    "precio_antes": 17999.0,
+    "precio_hoy": 25999.0,
+    "precio_actual_hoy": 25999.0,
+    "diff_abs": 8000.0,
+    "diff_pct": 44.45
+  },
+  {
+    "plu": "598",
+    "nombre": "Brocoli X Kg",
+    "marca": "Nuestras Verduras",
+    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Brocoli",
+    "precio_antes": 3699.0,
+    "precio_hoy": 5299.0,
+    "precio_actual_hoy": 5299.0,
+    "diff_abs": 1600.0,
+    "diff_pct": 43.25
+  },
+  {
+    "plu": "15241",
+    "nombre": "Jamon Cocido Feteado. Primera Mar . 1 Kgm",
+    "marca": "Campo Austral",
+    "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
+    "precio_antes": 16009.0,
+    "precio_hoy": 22905.0,
+    "precio_actual_hoy": 22905.0,
+    "diff_abs": 6896.0,
+    "diff_pct": 43.08
   }
 ]
