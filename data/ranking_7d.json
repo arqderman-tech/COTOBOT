@@ -22,8 +22,8 @@
     "diff_pct": 90.09
   },
   {
-    "plu": "535402",
-    "nombre": "Postre De Dulce De Leche Ilolay 120 Grm",
+    "plu": "535401",
+    "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -33,8 +33,8 @@
     "diff_pct": 90.09
   },
   {
-    "plu": "535401",
-    "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
+    "plu": "535402",
+    "nombre": "Postre De Dulce De Leche Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -165,10 +165,10 @@
     "diff_pct": 50.01
   },
   {
-    "plu": "34896",
-    "nombre": "Fiamb.D/Cerdo Feteado Campo Austra Xkg",
+    "plu": "126",
+    "nombre": "Fiambre De Cerdo CAMPO AUSTRAL X Kg (Por pieza)",
     "marca": "Campo Austral",
-    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
+    "categoria": "JAMON Y PALETA COCIDA > Frescos > Fiambres > Fiambre de Cerdo > FIAMBRES > FIAMBRERIA > ALIMENTOS FRESCOS",
     "precio_antes": 11529.0,
     "precio_hoy": 16965.0,
     "precio_actual_hoy": 16965.0,
@@ -176,10 +176,10 @@
     "diff_pct": 47.15
   },
   {
-    "plu": "126",
-    "nombre": "Fiambre De Cerdo CAMPO AUSTRAL X Kg (Por pieza)",
+    "plu": "34896",
+    "nombre": "Fiamb.D/Cerdo Feteado Campo Austra Xkg",
     "marca": "Campo Austral",
-    "categoria": "JAMON Y PALETA COCIDA > Frescos > Fiambres > Fiambre de Cerdo > FIAMBRES > FIAMBRERIA > ALIMENTOS FRESCOS",
+    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
     "precio_antes": 11529.0,
     "precio_hoy": 16965.0,
     "precio_actual_hoy": 16965.0,
