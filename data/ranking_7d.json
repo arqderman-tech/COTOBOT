@@ -11,17 +11,6 @@
     "diff_pct": 160.03
   },
   {
-    "plu": "535400",
-    "nombre": "Postre De Chocolate Ilolay 120 Grm",
-    "marca": "Ilolay",
-    "categoria": "Postres > Lácteos > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1899.0,
-    "precio_actual_hoy": 1899.0,
-    "diff_abs": 900.0,
-    "diff_pct": 90.09
-  },
-  {
     "plu": "535401",
     "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
     "marca": "Ilolay",
@@ -35,6 +24,17 @@
   {
     "plu": "535402",
     "nombre": "Postre De Dulce De Leche Ilolay 120 Grm",
+    "marca": "Ilolay",
+    "categoria": "Postres > Lácteos > Frescos",
+    "precio_antes": 999.0,
+    "precio_hoy": 1899.0,
+    "precio_actual_hoy": 1899.0,
+    "diff_abs": 900.0,
+    "diff_pct": 90.09
+  },
+  {
+    "plu": "535400",
+    "nombre": "Postre De Chocolate Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -97,17 +97,6 @@
     "precio_actual_hoy": 3299.0,
     "diff_abs": 1300.0,
     "diff_pct": 65.03
-  },
-  {
-    "plu": "47601",
-    "nombre": "Copos De Chocolate X Kg",
-    "marca": NaN,
-    "categoria": "Frutas y Verduras > Frescos > Cereales y Harinas",
-    "precio_antes": 6999.0,
-    "precio_hoy": 11499.0,
-    "precio_actual_hoy": 11499.0,
-    "diff_abs": 4500.0,
-    "diff_pct": 64.29
   },
   {
     "plu": "495917",
@@ -218,5 +207,16 @@
     "precio_actual_hoy": 22905.0,
     "diff_abs": 6896.0,
     "diff_pct": 43.08
+  },
+  {
+    "plu": "34890",
+    "nombre": "Salchichon Primav. Fetead Ebro Xkg",
+    "marca": "Ebro",
+    "categoria": "Salchichón > Frescos > Fiambres",
+    "precio_antes": 8509.0,
+    "precio_hoy": 12159.0,
+    "precio_actual_hoy": 12159.0,
+    "diff_abs": 3650.0,
+    "diff_pct": 42.9
   }
 ]

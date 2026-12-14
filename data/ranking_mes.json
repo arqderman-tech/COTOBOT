@@ -132,8 +132,8 @@
     "diff_pct": 66.75
   },
   {
-    "plu": "548840",
-    "nombre": "Pimenton Ahumado Dicomere 50 Grm",
+    "plu": "485660",
+    "nombre": "Curry Dicomere Dicomere Bol 50 Grm",
     "marca": "Dicomere",
     "categoria": "Especias > Condimento en Polvo > Almacén",
     "precio_antes": 839.0,
@@ -154,8 +154,8 @@
     "diff_pct": 66.75
   },
   {
-    "plu": "485660",
-    "nombre": "Curry Dicomere Dicomere Bol 50 Grm",
+    "plu": "548840",
+    "nombre": "Pimenton Ahumado Dicomere 50 Grm",
     "marca": "Dicomere",
     "categoria": "Especias > Condimento en Polvo > Almacén",
     "precio_antes": 839.0,
@@ -163,6 +163,17 @@
     "precio_actual_hoy": 1399.0,
     "diff_abs": 560.0,
     "diff_pct": 66.75
+  },
+  {
+    "plu": "549365",
+    "nombre": "Pesto Dicomere 30 Grm",
+    "marca": "Dicomere",
+    "categoria": "Especias > Condimento en Polvo > Almacén",
+    "precio_antes": 899.0,
+    "precio_hoy": 1499.0,
+    "precio_actual_hoy": 1499.0,
+    "diff_abs": 600.0,
+    "diff_pct": 66.74
   },
   {
     "plu": "485652",
@@ -184,17 +195,6 @@
     "precio_hoy": 1599.0,
     "precio_actual_hoy": 1599.0,
     "diff_abs": 640.0,
-    "diff_pct": 66.74
-  },
-  {
-    "plu": "549365",
-    "nombre": "Pesto Dicomere 30 Grm",
-    "marca": "Dicomere",
-    "categoria": "Especias > Condimento en Polvo > Almacén",
-    "precio_antes": 899.0,
-    "precio_hoy": 1499.0,
-    "precio_actual_hoy": 1499.0,
-    "diff_abs": 600.0,
     "diff_pct": 66.74
   },
   {
