@@ -1,9 +1,9 @@
 {
   "fecha": "20261216",
-  "total_productos": 15194,
+  "total_productos": 15212,
   "variacion_dia": 0.11,
   "variacion_7d": 0.62,
-  "variacion_mes": 1.29,
+  "variacion_mes": 1.3,
   "variacion_6m": 8.02,
   "variacion_anio": null,
   "categorias_dia": [
@@ -12,8 +12,8 @@
       "variacion_pct_promedio": 0.05,
       "productos_subieron": 17,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 2982,
-      "total_productos": 2999
+      "productos_sin_cambio": 2980,
+      "total_productos": 2997
     },
     {
       "categoria": "Frescos",
@@ -25,19 +25,19 @@
     },
     {
       "categoria": "Congelados",
-      "variacion_pct_promedio": 0.64,
+      "variacion_pct_promedio": 0.65,
       "productos_subieron": 18,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 130,
-      "total_productos": 148
+      "productos_sin_cambio": 129,
+      "total_productos": 147
     },
     {
       "categoria": "Limpieza",
-      "variacion_pct_promedio": 0.27,
+      "variacion_pct_promedio": 0.28,
       "productos_subieron": 15,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 364,
-      "total_productos": 379
+      "productos_sin_cambio": 363,
+      "total_productos": 378
     },
     {
       "categoria": "Cuidado Personal",
@@ -300,8 +300,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 2,
-      "total_productos": 2
+      "productos_sin_cambio": 1,
+      "total_productos": 1
     },
     {
       "categoria": "Condimentos > Almacén > Aceites y Condimentos > Aceites > Aceite Dende",
@@ -1268,8 +1268,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 36,
-      "total_productos": 36
+      "productos_sin_cambio": 37,
+      "total_productos": 37
     },
     {
       "categoria": "Limpieza > Difusor Contínuo > Desodorantes de Ambiente > Aromatizantes de Ambiente > Aparatos y Difusores",
@@ -1444,8 +1444,8 @@
       "variacion_pct_promedio": 0.1,
       "productos_subieron": 1,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 55,
-      "total_productos": 56
+      "productos_sin_cambio": 54,
+      "total_productos": 55
     },
     {
       "categoria": "Maracuyá > Frutas y Verduras > Frutas > Frescos",
@@ -1612,8 +1612,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 18,
-      "total_productos": 18
+      "productos_sin_cambio": 17,
+      "total_productos": 17
     },
     {
       "categoria": "Mermeladas y Dulces > Almacén",
@@ -2353,11 +2353,11 @@
     },
     {
       "categoria": "Papas con Formas > Papas Congeladas / Fritas > Congelados",
-      "variacion_pct_promedio": 2.74,
+      "variacion_pct_promedio": 3.42,
       "productos_subieron": 3,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 2,
-      "total_productos": 5
+      "productos_sin_cambio": 1,
+      "total_productos": 4
     },
     {
       "categoria": "Papas Noisettes > Papas Congeladas / Fritas > Congelados",
@@ -2492,8 +2492,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 74,
-      "total_productos": 74
+      "productos_sin_cambio": 75,
+      "total_productos": 75
     },
     {
       "categoria": "Pastas Frescas y Tapas > PASTAS > Frescos > Fideos y Ñoquis > Fideos > FIDEOS > ALIMENTOS FRESCOS",
@@ -4668,8 +4668,8 @@
       "variacion_pct_promedio": 0.0,
       "productos_subieron": 0,
       "productos_bajaron": 0,
-      "productos_sin_cambio": 31,
-      "total_productos": 31
+      "productos_sin_cambio": 30,
+      "total_productos": 30
     },
     {
       "categoria": "Turrones y Confituras > Tortas y Postres > Productos de Navidad > Productos Navideños > Panaderia > Almacén",
@@ -4977,11 +4977,11 @@
     },
     {
       "categoria": "Verduras > Tomates > Hortalizas > Frutas y Verduras > Frescos",
-      "variacion_pct_promedio": 9.66,
+      "variacion_pct_promedio": 8.97,
       "productos_subieron": 10,
       "productos_bajaron": 2,
-      "productos_sin_cambio": 1,
-      "total_productos": 13
+      "productos_sin_cambio": 2,
+      "total_productos": 14
     },
     {
       "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
@@ -5526,8 +5526,8 @@
       "diff_pct": -30.36
     },
     {
-      "plu": "13380",
-      "nombre": "Jamon Cocido Clásico Fetead Lario X Kg",
+      "plu": "13379",
+      "nombre": "Jamon Cocido Clasico Lario x Kg (Por pieza)",
       "marca": "Lario",
       "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
       "precio_antes": 24189.0,
@@ -5537,8 +5537,8 @@
       "diff_pct": -30.14
     },
     {
-      "plu": "13379",
-      "nombre": "Jamon Cocido Clasico Lario x Kg (Por pieza)",
+      "plu": "13380",
+      "nombre": "Jamon Cocido Clásico Fetead Lario X Kg",
       "marca": "Lario",
       "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
       "precio_antes": 24189.0,
@@ -5594,5 +5594,5 @@
   ],
   "productos_subieron_dia": 274,
   "productos_bajaron_dia": 25,
-  "productos_sin_cambio_dia": 14883
+  "productos_sin_cambio_dia": 14877
 }

@@ -33,6 +33,17 @@
     "diff_pct": 105.74
   },
   {
+    "plu": "535400",
+    "nombre": "Postre De Chocolate Ilolay 120 Grm",
+    "marca": "Ilolay",
+    "categoria": "Postres > Lácteos > Frescos",
+    "precio_antes": 999.0,
+    "precio_hoy": 1899.0,
+    "precio_actual_hoy": 1899.0,
+    "diff_abs": 900.0,
+    "diff_pct": 90.09
+  },
+  {
     "plu": "535402",
     "nombre": "Postre De Dulce De Leche Ilolay 120 Grm",
     "marca": "Ilolay",
@@ -46,17 +57,6 @@
   {
     "plu": "535401",
     "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
-    "marca": "Ilolay",
-    "categoria": "Postres > Lácteos > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1899.0,
-    "precio_actual_hoy": 1899.0,
-    "diff_abs": 900.0,
-    "diff_pct": 90.09
-  },
-  {
-    "plu": "535400",
-    "nombre": "Postre De Chocolate Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -110,6 +110,17 @@
     "diff_pct": 66.31
   },
   {
+    "plu": "47601",
+    "nombre": "Copos De Chocolate X Kg",
+    "marca": NaN,
+    "categoria": "Frutas y Verduras > Frescos > Cereales y Harinas",
+    "precio_antes": 6999.0,
+    "precio_hoy": 11499.0,
+    "precio_actual_hoy": 11499.0,
+    "diff_abs": 4500.0,
+    "diff_pct": 64.29
+  },
+  {
     "plu": "42216",
     "nombre": "Pata Con Piel X Kg Congelados",
     "marca": "Coto",
@@ -154,8 +165,8 @@
     "diff_pct": 58.34
   },
   {
-    "plu": "38889",
-    "nombre": "Lomo Horneado BOCATTI X Kg (Por pieza)",
+    "plu": "46139",
+    "nombre": "Lomo Horneado Fetea Bocatti . 1 Kgm",
     "marca": "Bocatti",
     "categoria": "Lomo > Frescos > Fiambres",
     "precio_antes": 20379.0,
@@ -165,8 +176,8 @@
     "diff_pct": 57.96
   },
   {
-    "plu": "46139",
-    "nombre": "Lomo Horneado Fetea Bocatti . 1 Kgm",
+    "plu": "38889",
+    "nombre": "Lomo Horneado BOCATTI X Kg (Por pieza)",
     "marca": "Bocatti",
     "categoria": "Lomo > Frescos > Fiambres",
     "precio_antes": 20379.0,
@@ -207,16 +218,5 @@
     "precio_actual_hoy": 1159.0,
     "diff_abs": 410.0,
     "diff_pct": 54.74
-  },
-  {
-    "plu": "456",
-    "nombre": "Sandia Nacional Xkg",
-    "marca": "Nuestras Frutas",
-    "categoria": "Sandias > Frutas y Verduras > Frutas > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1499.0,
-    "precio_actual_hoy": 1499.0,
-    "diff_abs": 500.0,
-    "diff_pct": 50.05
   }
 ]
