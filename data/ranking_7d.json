@@ -44,8 +44,8 @@
     "diff_pct": 90.09
   },
   {
-    "plu": "535400",
-    "nombre": "Postre De Chocolate Ilolay 120 Grm",
+    "plu": "535401",
+    "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -55,8 +55,8 @@
     "diff_pct": 90.09
   },
   {
-    "plu": "535401",
-    "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
+    "plu": "535400",
+    "nombre": "Postre De Chocolate Ilolay 120 Grm",
     "marca": "Ilolay",
     "categoria": "Postres > Lácteos > Frescos",
     "precio_antes": 999.0,
@@ -77,6 +77,39 @@
     "diff_pct": 87.52
   },
   {
+    "plu": "598",
+    "nombre": "Brocoli X Kg",
+    "marca": "Nuestras Verduras",
+    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Brocoli",
+    "precio_antes": 3699.0,
+    "precio_hoy": 6299.0,
+    "precio_actual_hoy": 6299.0,
+    "diff_abs": 2600.0,
+    "diff_pct": 70.29
+  },
+  {
+    "plu": "709",
+    "nombre": "Pimiento Amarillo   Xkg   ",
+    "marca": NaN,
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 4999.0,
+    "precio_hoy": 8499.0,
+    "precio_actual_hoy": 8499.0,
+    "diff_abs": 3500.0,
+    "diff_pct": 70.01
+  },
+  {
+    "plu": "618810",
+    "nombre": "Queso Gouda Trozado S/L Las Tres Niñas Paq 250 Grm",
+    "marca": "Las Tres Niñas",
+    "categoria": "Quesos > Queso Semiduro > Gouda > Frescos",
+    "precio_antes": 4509.0,
+    "precio_hoy": 7499.0,
+    "precio_actual_hoy": 7499.0,
+    "diff_abs": 2990.0,
+    "diff_pct": 66.31
+  },
+  {
     "plu": "42216",
     "nombre": "Pata Con Piel X Kg Congelados",
     "marca": "Coto",
@@ -86,39 +119,6 @@
     "precio_actual_hoy": 5249.3,
     "diff_abs": 2900.0,
     "diff_pct": 63.06
-  },
-  {
-    "plu": "598",
-    "nombre": "Brocoli X Kg",
-    "marca": "Nuestras Verduras",
-    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Brocoli",
-    "precio_antes": 3699.0,
-    "precio_hoy": 5999.0,
-    "precio_actual_hoy": 5999.0,
-    "diff_abs": 2300.0,
-    "diff_pct": 62.18
-  },
-  {
-    "plu": "69977",
-    "nombre": "Bondiola PALADINI X Kg (Por pieza)",
-    "marca": "Paladini",
-    "categoria": "Frescos > Fiambres > Bondiola",
-    "precio_antes": 53675.0,
-    "precio_hoy": 86705.0,
-    "precio_actual_hoy": 86705.0,
-    "diff_abs": 33030.0,
-    "diff_pct": 61.54
-  },
-  {
-    "plu": "34913",
-    "nombre": "Bondiola Feteada PALADINI Xkg",
-    "marca": "Paladini",
-    "categoria": "Frescos > Fiambres > Bondiola",
-    "precio_antes": 53675.0,
-    "precio_hoy": 86705.0,
-    "precio_actual_hoy": 86705.0,
-    "diff_abs": 33030.0,
-    "diff_pct": 61.54
   },
   {
     "plu": "17843",
@@ -143,15 +143,15 @@
     "diff_pct": 60.01
   },
   {
-    "plu": "709",
-    "nombre": "Pimiento Amarillo   Xkg   ",
-    "marca": NaN,
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
-    "precio_antes": 4999.0,
-    "precio_hoy": 7999.0,
-    "precio_actual_hoy": 7999.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 60.01
+    "plu": "13965",
+    "nombre": "Pimiento Amarillo Especial X 1 Kgm",
+    "marca": "Coto",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 5999.0,
+    "precio_hoy": 9499.0,
+    "precio_actual_hoy": 9499.0,
+    "diff_abs": 3500.0,
+    "diff_pct": 58.34
   },
   {
     "plu": "38889",
@@ -187,6 +187,17 @@
     "diff_pct": 56.48
   },
   {
+    "plu": "13961",
+    "nombre": "Tomate Cherry mixto x Kg",
+    "marca": NaN,
+    "categoria": "Verduras > Tomates > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 7999.0,
+    "precio_hoy": 12499.0,
+    "precio_actual_hoy": 12499.0,
+    "diff_abs": 4500.0,
+    "diff_pct": 56.26
+  },
+  {
     "plu": "495917",
     "nombre": "Pizzitos Jamón Y Queso Nikitos Paq 80 Grm",
     "marca": "Nikitos",
@@ -207,16 +218,5 @@
     "precio_actual_hoy": 1499.0,
     "diff_abs": 500.0,
     "diff_pct": 50.05
-  },
-  {
-    "plu": "686",
-    "nombre": "Zanahoria Seleccion   Xkg",
-    "marca": NaN,
-    "categoria": "Zanahoria > Verduras > Hortalizas > Frutas y Verduras > Frescos",
-    "precio_antes": 1599.0,
-    "precio_hoy": 2399.0,
-    "precio_actual_hoy": 2399.0,
-    "diff_abs": 800.0,
-    "diff_pct": 50.03
   }
 ]
