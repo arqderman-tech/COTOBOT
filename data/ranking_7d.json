@@ -1,25 +1,14 @@
 [
   {
-    "plu": "485403",
-    "nombre": "Ropa Interior  TENA Pants Clásico+C15 Talle L X8",
-    "marca": "Tena",
-    "categoria": "Ropa Interior > Productos para Incontinencia > Perfumería > Pañales y Productos para Incontinencia",
-    "precio_antes": 2045.0,
-    "precio_hoy": 22092.99,
-    "precio_actual_hoy": 22092.99,
-    "diff_abs": 20047.99,
-    "diff_pct": 980.34
-  },
-  {
-    "plu": "531676",
-    "nombre": "Tampones Sin Aplicador Regular NOSOTRAS 16 Uni",
-    "marca": "Nosotras",
-    "categoria": "Tampones > Protección Femenina > Perfumería",
-    "precio_antes": 1221.7,
-    "precio_hoy": 5683.99,
-    "precio_actual_hoy": 5683.99,
-    "diff_abs": 4462.29,
-    "diff_pct": 365.25
+    "plu": "164875",
+    "nombre": "Mani Salado Krach-Itos Frito Salado Paq 65 Grm",
+    "marca": "Kranch-Itos",
+    "categoria": "Snacks > Mani > Almacén",
+    "precio_antes": 248.92,
+    "precio_hoy": 1359.0,
+    "precio_actual_hoy": 1359.0,
+    "diff_abs": 1110.08,
+    "diff_pct": 445.96
   },
   {
     "plu": "42210",
@@ -33,39 +22,6 @@
     "diff_pct": 105.74
   },
   {
-    "plu": "535400",
-    "nombre": "Postre De Chocolate Ilolay 120 Grm",
-    "marca": "Ilolay",
-    "categoria": "Postres > Lácteos > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1899.0,
-    "precio_actual_hoy": 1899.0,
-    "diff_abs": 900.0,
-    "diff_pct": 90.09
-  },
-  {
-    "plu": "535402",
-    "nombre": "Postre De Dulce De Leche Ilolay 120 Grm",
-    "marca": "Ilolay",
-    "categoria": "Postres > Lácteos > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1899.0,
-    "precio_actual_hoy": 1899.0,
-    "diff_abs": 900.0,
-    "diff_pct": 90.09
-  },
-  {
-    "plu": "535401",
-    "nombre": "Postre Sabor Vainilla Con Dulce De Leche Ilolay 120 Grm",
-    "marca": "Ilolay",
-    "categoria": "Postres > Lácteos > Frescos",
-    "precio_antes": 999.0,
-    "precio_hoy": 1899.0,
-    "precio_actual_hoy": 1899.0,
-    "diff_abs": 900.0,
-    "diff_pct": 90.09
-  },
-  {
     "plu": "42212",
     "nombre": "Muslo Con Piel X Kg Congelados",
     "marca": "Coto",
@@ -75,17 +31,6 @@
     "precio_actual_hoy": 5249.3,
     "diff_abs": 3500.0,
     "diff_pct": 87.52
-  },
-  {
-    "plu": "598",
-    "nombre": "Brocoli X Kg",
-    "marca": "Nuestras Verduras",
-    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Brocoli",
-    "precio_antes": 3699.0,
-    "precio_hoy": 6299.0,
-    "precio_actual_hoy": 6299.0,
-    "diff_abs": 2600.0,
-    "diff_pct": 70.29
   },
   {
     "plu": "709",
@@ -143,17 +88,6 @@
     "diff_pct": 60.15
   },
   {
-    "plu": "521599",
-    "nombre": "Salmon Rosado Porcion Latitud 45 Env 113 Grm",
-    "marca": "Latitud 45",
-    "categoria": "Pescaderia > Frescos > Entero Eviscerado",
-    "precio_antes": 4999.0,
-    "precio_hoy": 7999.0,
-    "precio_actual_hoy": 7999.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 60.01
-  },
-  {
     "plu": "13965",
     "nombre": "Pimiento Amarillo Especial X 1 Kgm",
     "marca": "Coto",
@@ -165,8 +99,8 @@
     "diff_pct": 58.34
   },
   {
-    "plu": "46139",
-    "nombre": "Lomo Horneado Fetea Bocatti . 1 Kgm",
+    "plu": "38889",
+    "nombre": "Lomo Horneado BOCATTI X Kg (Por pieza)",
     "marca": "Bocatti",
     "categoria": "Lomo > Frescos > Fiambres",
     "precio_antes": 20379.0,
@@ -176,8 +110,8 @@
     "diff_pct": 57.96
   },
   {
-    "plu": "38889",
-    "nombre": "Lomo Horneado BOCATTI X Kg (Por pieza)",
+    "plu": "46139",
+    "nombre": "Lomo Horneado Fetea Bocatti . 1 Kgm",
     "marca": "Bocatti",
     "categoria": "Lomo > Frescos > Fiambres",
     "precio_antes": 20379.0,
@@ -218,5 +152,71 @@
     "precio_actual_hoy": 1159.0,
     "diff_abs": 410.0,
     "diff_pct": 54.74
+  },
+  {
+    "plu": "595770",
+    "nombre": "Triangulito Queso Cristal 100g",
+    "marca": "Cristal",
+    "categoria": "Talitas y Marineras > Panaderia Propia > Panaderia > Marineras > Almacén",
+    "precio_antes": 999.0,
+    "precio_hoy": 1499.0,
+    "precio_actual_hoy": 1499.0,
+    "diff_abs": 500.0,
+    "diff_pct": 50.05
+  },
+  {
+    "plu": "595771",
+    "nombre": "Triangulito Clásico Cristal 100g",
+    "marca": "Cristal",
+    "categoria": "Talitas y Marineras > Panaderia Propia > Panaderia > Marineras > Almacén",
+    "precio_antes": 999.0,
+    "precio_hoy": 1499.0,
+    "precio_actual_hoy": 1499.0,
+    "diff_abs": 500.0,
+    "diff_pct": 50.05
+  },
+  {
+    "plu": "595769",
+    "nombre": "Triangulito Pizza Cristal 100g",
+    "marca": "Cristal",
+    "categoria": "Talitas y Marineras > Panaderia Propia > Panaderia > Marineras > Almacén",
+    "precio_antes": 999.0,
+    "precio_hoy": 1499.0,
+    "precio_actual_hoy": 1499.0,
+    "diff_abs": 500.0,
+    "diff_pct": 50.05
+  },
+  {
+    "plu": "456",
+    "nombre": "Sandia Nacional Xkg",
+    "marca": "Nuestras Frutas",
+    "categoria": "Sandias > Frutas y Verduras > Frutas > Frescos",
+    "precio_antes": 999.0,
+    "precio_hoy": 1499.0,
+    "precio_actual_hoy": 1274.15,
+    "diff_abs": 500.0,
+    "diff_pct": 50.05
+  },
+  {
+    "plu": "446",
+    "nombre": "Banana Cavendish X Kg",
+    "marca": "Nuestras Frutas",
+    "categoria": "Frutas y Verduras > Frutas > Frescos > Bananas",
+    "precio_antes": 1999.0,
+    "precio_hoy": 2999.0,
+    "precio_actual_hoy": 2549.15,
+    "diff_abs": 1000.0,
+    "diff_pct": 50.03
+  },
+  {
+    "plu": "672",
+    "nombre": "Pimiento Verde   Xkg",
+    "marca": "-",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 3399.0,
+    "precio_hoy": 4999.0,
+    "precio_actual_hoy": 4249.15,
+    "diff_abs": 1600.0,
+    "diff_pct": 47.07
   }
 ]
