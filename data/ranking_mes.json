@@ -1,27 +1,5 @@
 [
   {
-    "plu": "480139",
-    "nombre": "Bolsa Compresora Dressware 40 X 60 Cm 1 U. Plana Manual",
-    "marca": "Dressware",
-    "categoria": "Limpieza > Bolsas Compresoras > Bolsas > Accesorios de Limpieza",
-    "precio_antes": 320.99,
-    "precio_hoy": 8520.99,
-    "precio_actual_hoy": 8520.99,
-    "diff_abs": 8200.0,
-    "diff_pct": 2554.6
-  },
-  {
-    "plu": "480144",
-    "nombre": "Bolsa Compresora Dressware 48 X 60 Cm 1 U. Formato Plana",
-    "marca": "Dressware",
-    "categoria": "Limpieza > Bolsas Compresoras > Bolsas > Accesorios de Limpieza",
-    "precio_antes": 2087.86,
-    "precio_hoy": 12710.99,
-    "precio_actual_hoy": 12710.99,
-    "diff_abs": 10623.13,
-    "diff_pct": 508.8
-  },
-  {
     "plu": "583237",
     "nombre": "Queso Para Plancha Con Orégano El Pastor 175g",
     "marca": "El Pastor",
@@ -55,6 +33,28 @@
     "diff_pct": 105.74
   },
   {
+    "plu": "671",
+    "nombre": "Pimiento Rojo   Xkg",
+    "marca": NaN,
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 3699.0,
+    "precio_hoy": 7499.0,
+    "precio_actual_hoy": 7499.0,
+    "diff_abs": 3800.0,
+    "diff_pct": 102.73
+  },
+  {
+    "plu": "35070",
+    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
+    "marca": "Cosecha Criolla",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 4299.0,
+    "precio_hoy": 8499.0,
+    "precio_actual_hoy": 8499.0,
+    "diff_abs": 4200.0,
+    "diff_pct": 97.7
+  },
+  {
     "plu": "525292",
     "nombre": "Arroz Arborio Terrasana Paq 500 Grm",
     "marca": "Terrasana",
@@ -64,6 +64,17 @@
     "precio_actual_hoy": 7399.0,
     "diff_abs": 3600.0,
     "diff_pct": 94.76
+  },
+  {
+    "plu": "502917",
+    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
+    "marca": "Terrasana",
+    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
+    "precio_antes": 2499.0,
+    "precio_hoy": 4499.0,
+    "precio_actual_hoy": 4499.0,
+    "diff_abs": 2000.0,
+    "diff_pct": 80.03
   },
   {
     "plu": "514422",
@@ -77,15 +88,26 @@
     "diff_pct": 80.03
   },
   {
-    "plu": "502917",
-    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
-    "marca": "Terrasana",
-    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
-    "precio_antes": 2499.0,
-    "precio_hoy": 4499.0,
-    "precio_actual_hoy": 4499.0,
-    "diff_abs": 2000.0,
-    "diff_pct": 80.03
+    "plu": "481582",
+    "nombre": "Queso En Aceite Reserva El Pastor Paq 200 Grm",
+    "marca": "El Pastor",
+    "categoria": "Quesos Especiales > Quesos > Importados > Frescos > España",
+    "precio_antes": 9999.0,
+    "precio_hoy": 17999.0,
+    "precio_actual_hoy": 17999.0,
+    "diff_abs": 8000.0,
+    "diff_pct": 80.01
+  },
+  {
+    "plu": "481585",
+    "nombre": "Queso De Mezcla Añejo Pata Vie EL PASTOR Paq 200 Grm",
+    "marca": "El Pastor",
+    "categoria": "Quesos Especiales > Quesos > Frescos",
+    "precio_antes": 9999.0,
+    "precio_hoy": 17599.0,
+    "precio_actual_hoy": 17599.0,
+    "diff_abs": 7600.0,
+    "diff_pct": 76.01
   },
   {
     "plu": "586520",
@@ -110,28 +132,6 @@
     "diff_pct": 70.29
   },
   {
-    "plu": "671",
-    "nombre": "Pimiento Rojo   Xkg",
-    "marca": NaN,
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
-    "precio_antes": 4499.0,
-    "precio_hoy": 7499.0,
-    "precio_actual_hoy": 7499.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 66.68
-  },
-  {
-    "plu": "65678",
-    "nombre": "Espinaca X Uni",
-    "marca": NaN,
-    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Espinaca",
-    "precio_antes": 1999.0,
-    "precio_hoy": 3299.0,
-    "precio_actual_hoy": 3299.0,
-    "diff_abs": 1300.0,
-    "diff_pct": 65.03
-  },
-  {
     "plu": "268985",
     "nombre": "Dulce De Membrillo Esnaola 700g",
     "marca": "Esnaola",
@@ -141,6 +141,17 @@
     "precio_actual_hoy": 13999.0,
     "diff_abs": 5500.0,
     "diff_pct": 64.71
+  },
+  {
+    "plu": "268986",
+    "nombre": "Dulce De Batata A La Vainilla Esnaola 700g",
+    "marca": "Esnaola",
+    "categoria": "Quesos > Frescos > FIAMBRERIA > Dulces > DULCES > Batata > ALIMENTOS FRESCOS",
+    "precio_antes": 6399.0,
+    "precio_hoy": 10499.0,
+    "precio_actual_hoy": 10499.0,
+    "diff_abs": 4100.0,
+    "diff_pct": 64.07
   },
   {
     "plu": "268984",
@@ -163,6 +174,17 @@
     "precio_actual_hoy": 7499.0,
     "diff_abs": 2900.0,
     "diff_pct": 63.06
+  },
+  {
+    "plu": "481584",
+    "nombre": "Queso De Oveja Curado El Pastor Paq 150 Grm",
+    "marca": "El Pastor",
+    "categoria": "Quesos Especiales > Quesos > Frescos",
+    "precio_antes": 7999.0,
+    "precio_hoy": 12819.0,
+    "precio_actual_hoy": 12819.0,
+    "diff_abs": 4820.0,
+    "diff_pct": 60.26
   },
   {
     "plu": "17843",
@@ -196,27 +218,5 @@
     "precio_actual_hoy": 4799.0,
     "diff_abs": 1800.0,
     "diff_pct": 60.02
-  },
-  {
-    "plu": "709",
-    "nombre": "Pimiento Amarillo   Xkg   ",
-    "marca": NaN,
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
-    "precio_antes": 5499.0,
-    "precio_hoy": 8499.0,
-    "precio_actual_hoy": 8499.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 54.56
-  },
-  {
-    "plu": "35070",
-    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
-    "marca": "Cosecha Criolla",
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
-    "precio_antes": 5499.0,
-    "precio_hoy": 8499.0,
-    "precio_actual_hoy": 8499.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 54.56
   }
 ]
