@@ -1,5 +1,16 @@
 [
   {
+    "plu": "671",
+    "nombre": "Pimiento Rojo   Xkg",
+    "marca": NaN,
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 3699.0,
+    "precio_hoy": 8999.0,
+    "precio_actual_hoy": 8999.0,
+    "diff_abs": 5300.0,
+    "diff_pct": 143.28
+  },
+  {
     "plu": "583237",
     "nombre": "Queso Para Plancha Con Orégano El Pastor 175g",
     "marca": "El Pastor",
@@ -9,6 +20,17 @@
     "precio_actual_hoy": 11999.0,
     "diff_abs": 7000.0,
     "diff_pct": 140.03
+  },
+  {
+    "plu": "35070",
+    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
+    "marca": "Cosecha Criolla",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 4299.0,
+    "precio_hoy": 9999.0,
+    "precio_actual_hoy": 9999.0,
+    "diff_abs": 5700.0,
+    "diff_pct": 132.59
   },
   {
     "plu": "583238",
@@ -22,37 +44,15 @@
     "diff_pct": 118.02
   },
   {
-    "plu": "42210",
-    "nombre": "Pata Muslo Con Piel X Kg Congelados",
-    "marca": "Coto",
-    "categoria": "por Kg > X Kg > Pollo Trozado Congelado > Pata Muslo con Piel > Frescos > Aves",
-    "precio_antes": 3499.0,
-    "precio_hoy": 7199.0,
-    "precio_actual_hoy": 7199.0,
-    "diff_abs": 3700.0,
-    "diff_pct": 105.74
-  },
-  {
-    "plu": "671",
-    "nombre": "Pimiento Rojo   Xkg",
-    "marca": NaN,
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
-    "precio_antes": 3699.0,
-    "precio_hoy": 7499.0,
-    "precio_actual_hoy": 7499.0,
-    "diff_abs": 3800.0,
-    "diff_pct": 102.73
-  },
-  {
-    "plu": "35070",
-    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
-    "marca": "Cosecha Criolla",
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
-    "precio_antes": 4299.0,
-    "precio_hoy": 8499.0,
-    "precio_actual_hoy": 8499.0,
-    "diff_abs": 4200.0,
-    "diff_pct": 97.7
+    "plu": "43626",
+    "nombre": "Pez Espada En Rodajas X Kg",
+    "marca": "Nuestra Pescaderia",
+    "categoria": "Pescaderia > Congelados",
+    "precio_antes": 19450.0,
+    "precio_hoy": 39990.0,
+    "precio_actual_hoy": 31992.0,
+    "diff_abs": 20540.0,
+    "diff_pct": 105.6
   },
   {
     "plu": "525292",
@@ -64,6 +64,17 @@
     "precio_actual_hoy": 7399.0,
     "diff_abs": 3600.0,
     "diff_pct": 94.76
+  },
+  {
+    "plu": "672",
+    "nombre": "Pimiento Verde   Xkg",
+    "marca": "-",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 3299.0,
+    "precio_hoy": 5999.0,
+    "precio_actual_hoy": 5999.0,
+    "diff_abs": 2700.0,
+    "diff_pct": 81.84
   },
   {
     "plu": "502917",
@@ -132,6 +143,28 @@
     "diff_pct": 70.29
   },
   {
+    "plu": "32342",
+    "nombre": "Huevo Blanco Maple X 30u",
+    "marca": "Avicoper",
+    "categoria": "Huevos Blanco > Huevos > HUEVOS > Frescos > CARNICERIA > ALIMENTOS FRESCOS",
+    "precio_antes": 5990.0,
+    "precio_hoy": 9990.0,
+    "precio_actual_hoy": 9990.0,
+    "diff_abs": 4000.0,
+    "diff_pct": 66.78
+  },
+  {
+    "plu": "35071",
+    "nombre": "Pimiento Verde Cosecha criolla x Kg",
+    "marca": "Cosecha Criolla",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 3899.0,
+    "precio_hoy": 6499.0,
+    "precio_actual_hoy": 6499.0,
+    "diff_abs": 2600.0,
+    "diff_pct": 66.68
+  },
+  {
     "plu": "268985",
     "nombre": "Dulce De Membrillo Esnaola 700g",
     "marca": "Esnaola",
@@ -165,6 +198,17 @@
     "diff_pct": 64.07
   },
   {
+    "plu": "709",
+    "nombre": "Pimiento Amarillo   Xkg   ",
+    "marca": NaN,
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 5499.0,
+    "precio_hoy": 8999.0,
+    "precio_actual_hoy": 8999.0,
+    "diff_abs": 3500.0,
+    "diff_pct": 63.65
+  },
+  {
     "plu": "42216",
     "nombre": "Pata Con Piel X Kg Congelados",
     "marca": "Coto",
@@ -174,49 +218,5 @@
     "precio_actual_hoy": 7499.0,
     "diff_abs": 2900.0,
     "diff_pct": 63.06
-  },
-  {
-    "plu": "481584",
-    "nombre": "Queso De Oveja Curado El Pastor Paq 150 Grm",
-    "marca": "El Pastor",
-    "categoria": "Quesos Especiales > Quesos > Frescos",
-    "precio_antes": 7999.0,
-    "precio_hoy": 12819.0,
-    "precio_actual_hoy": 12819.0,
-    "diff_abs": 4820.0,
-    "diff_pct": 60.26
-  },
-  {
-    "plu": "17843",
-    "nombre": "Filet de merluza despinado con piel x Kg",
-    "marca": "Coto",
-    "categoria": "Pescaderia > Frescos > Filete",
-    "precio_antes": 9990.0,
-    "precio_hoy": 15999.0,
-    "precio_actual_hoy": 12799.2,
-    "diff_abs": 6009.0,
-    "diff_pct": 60.15
-  },
-  {
-    "plu": "17859",
-    "nombre": "Mejillon Pelado Cocido Chileno Congelado X Kg\r\n",
-    "marca": "Nuestra Pescaderia",
-    "categoria": "Pescaderia > Mariscos > Congelados",
-    "precio_antes": 9990.0,
-    "precio_hoy": 15990.0,
-    "precio_actual_hoy": 15990.0,
-    "diff_abs": 6000.0,
-    "diff_pct": 60.06
-  },
-  {
-    "plu": "647",
-    "nombre": "Hinojo X Kg",
-    "marca": "Nuestras Verduras",
-    "categoria": "Verduras de Hoja > Verduras De Hoja > Verduras > Hinojo > Frutas y Verduras > Frutas Y Verduras > Frescos",
-    "precio_antes": 2999.0,
-    "precio_hoy": 4799.0,
-    "precio_actual_hoy": 4799.0,
-    "diff_abs": 1800.0,
-    "diff_pct": 60.02
   }
 ]

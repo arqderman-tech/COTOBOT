@@ -1,25 +1,14 @@
 [
   {
-    "plu": "42210",
-    "nombre": "Pata Muslo Con Piel X Kg Congelados",
-    "marca": "Coto",
-    "categoria": "por Kg > X Kg > Pollo Trozado Congelado > Pata Muslo con Piel > Frescos > Aves",
-    "precio_antes": 3499.0,
-    "precio_hoy": 7199.0,
-    "precio_actual_hoy": 7199.0,
-    "diff_abs": 3700.0,
-    "diff_pct": 105.74
-  },
-  {
-    "plu": "42212",
-    "nombre": "Muslo Con Piel X Kg Congelados",
-    "marca": "Coto",
-    "categoria": "por Kg > Pollo Trozado Congelado > Muslo con Piel > Frescos > Aves",
-    "precio_antes": 3999.0,
-    "precio_hoy": 7499.0,
-    "precio_actual_hoy": 7499.0,
-    "diff_abs": 3500.0,
-    "diff_pct": 87.52
+    "plu": "624362",
+    "nombre": "Huevo blanco grande maple CYCLAMEN 30u",
+    "marca": "Cyclamen",
+    "categoria": "Huevos Blanco > Huevos > Frescos",
+    "precio_antes": 5490.0,
+    "precio_hoy": 9990.0,
+    "precio_actual_hoy": 9990.0,
+    "diff_abs": 4500.0,
+    "diff_pct": 81.97
   },
   {
     "plu": "618810",
@@ -33,180 +22,92 @@
     "diff_pct": 66.31
   },
   {
-    "plu": "42216",
-    "nombre": "Pata Con Piel X Kg Congelados",
-    "marca": "Coto",
-    "categoria": "por Kg > Pollo Trozado Congelado > Pata con Piel > Frescos > Aves",
-    "precio_antes": 4599.0,
-    "precio_hoy": 7499.0,
-    "precio_actual_hoy": 7499.0,
-    "diff_abs": 2900.0,
-    "diff_pct": 63.06
-  },
-  {
-    "plu": "17843",
-    "nombre": "Filet de merluza despinado con piel x Kg",
-    "marca": "Coto",
-    "categoria": "Pescaderia > Frescos > Filete",
-    "precio_antes": 9990.0,
-    "precio_hoy": 15999.0,
-    "precio_actual_hoy": 12799.2,
-    "diff_abs": 6009.0,
-    "diff_pct": 60.15
-  },
-  {
-    "plu": "38889",
-    "nombre": "Lomo Horneado BOCATTI X Kg (Por pieza)",
-    "marca": "Bocatti",
-    "categoria": "Lomo > Frescos > Fiambres",
-    "precio_antes": 20379.0,
-    "precio_hoy": 32190.0,
-    "precio_actual_hoy": 32190.0,
-    "diff_abs": 11811.0,
-    "diff_pct": 57.96
-  },
-  {
-    "plu": "46139",
-    "nombre": "Lomo Horneado Fetea Bocatti . 1 Kgm",
-    "marca": "Bocatti",
-    "categoria": "Lomo > Frescos > Fiambres",
-    "precio_antes": 20379.0,
-    "precio_hoy": 32190.0,
-    "precio_actual_hoy": 32190.0,
-    "diff_abs": 11811.0,
-    "diff_pct": 57.96
-  },
-  {
-    "plu": "199",
-    "nombre": "Queso Cremoso Fraccionado LA PAULINA Xkg",
-    "marca": "La Paulina",
-    "categoria": "Quesos Blandos > Quesos > Queso Cremoso > Frescos",
-    "precio_antes": 8499.0,
-    "precio_hoy": 13299.0,
-    "precio_actual_hoy": 13299.0,
-    "diff_abs": 4800.0,
-    "diff_pct": 56.48
-  },
-  {
-    "plu": "8899",
-    "nombre": "Leche Larga Vida Entera COTO Ttb 1 L",
-    "marca": "Coto",
-    "categoria": "Sin Tacc > Lácteos > Leches Larga Vida > Leches Enteras > Leches > Frescos",
-    "precio_antes": 1699.0,
-    "precio_hoy": 2499.0,
-    "precio_actual_hoy": 1666.08,
-    "diff_abs": 800.0,
-    "diff_pct": 47.09
-  },
-  {
-    "plu": "11973",
-    "nombre": "Leche Larga Vida Parcialmente Descremada COTO 1l",
-    "marca": "Coto",
-    "categoria": "Sin Tacc > Lácteos > Leches Larga Vida > Leches Descremadas > Leches > Frescos",
-    "precio_antes": 1699.0,
-    "precio_hoy": 2499.0,
-    "precio_actual_hoy": 1666.08,
-    "diff_abs": 800.0,
-    "diff_pct": 47.09
-  },
-  {
-    "plu": "163",
-    "nombre": "Port Salut PRIMERA MARCA X Kg",
-    "marca": "Primera Marca",
-    "categoria": "Quesos Blandos > Quesos > Queso Port Salut > Frescos",
-    "precio_antes": 9599.0,
-    "precio_hoy": 13799.0,
-    "precio_actual_hoy": 13799.0,
-    "diff_abs": 4200.0,
-    "diff_pct": 43.75
-  },
-  {
-    "plu": "17640",
-    "nombre": "Queso Barra Danbo El Prado X Kg",
-    "marca": "El Prado",
-    "categoria": "Quesos > Queso Semiduro > Frescos > Barras",
-    "precio_antes": 13499.0,
-    "precio_hoy": 19299.0,
-    "precio_actual_hoy": 19299.0,
-    "diff_abs": 5800.0,
-    "diff_pct": 42.97
-  },
-  {
-    "plu": "13375",
-    "nombre": "Fiamb.D/Cerdo Feteado- Lario X Kg",
-    "marca": "Lario",
-    "categoria": "Frescos > Fiambres > Fiambre de Cerdo",
-    "precio_antes": 13009.0,
-    "precio_hoy": 18589.0,
-    "precio_actual_hoy": 18589.0,
-    "diff_abs": 5580.0,
-    "diff_pct": 42.89
-  },
-  {
-    "plu": "13376",
-    "nombre": "Fiambre De Cerdo Lario x Kg (Por pieza)",
-    "marca": "Lario",
-    "categoria": "Frescos > Fiambres > Bondiola",
-    "precio_antes": 13009.0,
-    "precio_hoy": 18589.0,
-    "precio_actual_hoy": 18589.0,
-    "diff_abs": 5580.0,
-    "diff_pct": 42.89
-  },
-  {
-    "plu": "36242",
-    "nombre": "Salame Milan Campo Austral Feteado X Kg",
-    "marca": "Campo Austral",
-    "categoria": "Salame > SALAMES Y SALAMINES > Frescos > Fiambres > FIAMBRES > FIAMBRERIA > ALIMENTOS FRESCOS",
-    "precio_antes": 23149.0,
-    "precio_hoy": 33075.0,
-    "precio_actual_hoy": 33075.0,
-    "diff_abs": 9926.0,
-    "diff_pct": 42.88
-  },
-  {
-    "plu": "11097",
-    "nombre": "Jamon Crudo Serrano Artysan X 1 Kgm",
-    "marca": "Artysán",
-    "categoria": "Jamón Crudo > Jamón > Frescos > Fiambres",
-    "precio_antes": 48299.0,
-    "precio_hoy": 68999.0,
-    "precio_actual_hoy": 48285.5,
-    "diff_abs": 20700.0,
-    "diff_pct": 42.86
-  },
-  {
-    "plu": "11260",
-    "nombre": "Jamon Crudo Serrano Fetead Artysan X Kg",
-    "marca": "Artysán",
-    "categoria": "Jamón Crudo > Jamón > Frescos > Fiambres",
-    "precio_antes": 48299.0,
-    "precio_hoy": 68999.0,
-    "precio_actual_hoy": 48285.5,
-    "diff_abs": 20700.0,
-    "diff_pct": 42.86
-  },
-  {
-    "plu": "17940",
-    "nombre": "Surtido De Mariscos Congelado X Kg\r\n",
-    "marca": "Nuestra Pescaderia",
-    "categoria": "Pescaderia > Mariscos > Congelados",
-    "precio_antes": 18990.0,
-    "precio_hoy": 26990.0,
-    "precio_actual_hoy": 21592.0,
-    "diff_abs": 8000.0,
-    "diff_pct": 42.13
-  },
-  {
     "plu": "671",
     "nombre": "Pimiento Rojo   Xkg",
     "marca": NaN,
     "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
     "precio_antes": 5499.0,
-    "precio_hoy": 7499.0,
-    "precio_actual_hoy": 7499.0,
+    "precio_hoy": 8999.0,
+    "precio_actual_hoy": 8999.0,
+    "diff_abs": 3500.0,
+    "diff_pct": 63.65
+  },
+  {
+    "plu": "672",
+    "nombre": "Pimiento Verde   Xkg",
+    "marca": "-",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 3699.0,
+    "precio_hoy": 5999.0,
+    "precio_actual_hoy": 5999.0,
+    "diff_abs": 2300.0,
+    "diff_pct": 62.18
+  },
+  {
+    "plu": "16137",
+    "nombre": "Donuts Oreo + Baño De Chocolate Premium 1u",
+    "marca": "Premium",
+    "categoria": "Panaderia Propia > Panaderia > Donuts y Tulipas > Almacén",
+    "precio_antes": 999.0,
+    "precio_hoy": 1599.0,
+    "precio_actual_hoy": 1599.0,
+    "diff_abs": 600.0,
+    "diff_pct": 60.06
+  },
+  {
+    "plu": "35070",
+    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
+    "marca": "Cosecha Criolla",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 6499.0,
+    "precio_hoy": 9999.0,
+    "precio_actual_hoy": 9999.0,
+    "diff_abs": 3500.0,
+    "diff_pct": 53.85
+  },
+  {
+    "plu": "483399",
+    "nombre": "Leche Larga Vida Parcialmente Descremada LA SERENISIMA 2% 1l",
+    "marca": "La Serenisima",
+    "categoria": "Lácteos > Leches Larga Vida > Leches Descremadas > Leches > Frescos",
+    "precio_antes": 1970.0,
+    "precio_hoy": 3030.0,
+    "precio_actual_hoy": 2272.5,
+    "diff_abs": 1060.0,
+    "diff_pct": 53.81
+  },
+  {
+    "plu": "251876",
+    "nombre": "Leche Larga Vida Parcialmente Descremada Liviana 1% La Serenisima 1l",
+    "marca": "La Serenisima",
+    "categoria": "Lácteos > Leches Larga Vida > Leches Descremadas > Leches > Frescos",
+    "precio_antes": 1970.0,
+    "precio_hoy": 3030.0,
+    "precio_actual_hoy": 2272.5,
+    "diff_abs": 1060.0,
+    "diff_pct": 53.81
+  },
+  {
+    "plu": "251875",
+    "nombre": "Leche Larga Vida Entera Ua Clasica 3% LA SERENISIMA 1l",
+    "marca": "La Serenisima",
+    "categoria": "Lácteos > Leches Larga Vida > Leches Enteras > Leches > Frescos",
+    "precio_antes": 1970.0,
+    "precio_hoy": 3030.0,
+    "precio_actual_hoy": 2272.5,
+    "diff_abs": 1060.0,
+    "diff_pct": 53.81
+  },
+  {
+    "plu": "269210",
+    "nombre": "Pan Dulce Especial Chips Chocolate 400g",
+    "marca": ".",
+    "categoria": "Panaderia > Pan Dulce > Almacén",
+    "precio_antes": 4999.0,
+    "precio_hoy": 6999.0,
+    "precio_actual_hoy": 4549.35,
     "diff_abs": 2000.0,
-    "diff_pct": 36.37
+    "diff_pct": 40.01
   },
   {
     "plu": "13158",
@@ -218,5 +119,104 @@
     "precio_actual_hoy": 4999.0,
     "diff_abs": 1300.0,
     "diff_pct": 35.14
+  },
+  {
+    "plu": "683",
+    "nombre": "Tomate Perit .   Xkg",
+    "marca": NaN,
+    "categoria": "Verduras > Tomates > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 3699.0,
+    "precio_hoy": 4999.0,
+    "precio_actual_hoy": 4999.0,
+    "diff_abs": 1300.0,
+    "diff_pct": 35.14
+  },
+  {
+    "plu": "638474",
+    "nombre": "Alfajores Deubel de Maicena con Coco y Dulce de Leche 6unidades",
+    "marca": "Deubel",
+    "categoria": "Golosinas > Almacén > Alfajores",
+    "precio_antes": 3999.0,
+    "precio_hoy": 5299.0,
+    "precio_actual_hoy": 5299.0,
+    "diff_abs": 1300.0,
+    "diff_pct": 32.51
+  },
+  {
+    "plu": "61007",
+    "nombre": "Limón x Kg",
+    "marca": "Nuestras Frutas",
+    "categoria": "Limones > Frutas y Verduras > Frutas > Frescos",
+    "precio_antes": 2299.0,
+    "precio_hoy": 2999.0,
+    "precio_actual_hoy": 2999.0,
+    "diff_abs": 700.0,
+    "diff_pct": 30.45
+  },
+  {
+    "plu": "580665",
+    "nombre": "Palmeritas Pequeñas De Hojaldre Cristal 200g",
+    "marca": "Cristal",
+    "categoria": "Secas > Panaderia > Galletitas Dulces > Galletitas > Almacén",
+    "precio_antes": 1999.0,
+    "precio_hoy": 2599.0,
+    "precio_actual_hoy": 2599.0,
+    "diff_abs": 600.0,
+    "diff_pct": 30.02
+  },
+  {
+    "plu": "602260",
+    "nombre": "Merengues Mediano De Colores Cristal 100g",
+    "marca": "Cristal",
+    "categoria": "Panaderia > Galletitas Dulces > Galletitas > Especiales > Almacén",
+    "precio_antes": 1999.0,
+    "precio_hoy": 2590.0,
+    "precio_actual_hoy": 2590.0,
+    "diff_abs": 591.0,
+    "diff_pct": 29.56
+  },
+  {
+    "plu": "16134",
+    "nombre": "Donuts Con Baño Rosa Relleno Con Dulce De Leche Premium 1u",
+    "marca": "Premium",
+    "categoria": "Panaderia Propia > Panaderia > Donuts y Tulipas > Almacén",
+    "precio_antes": 899.0,
+    "precio_hoy": 1149.0,
+    "precio_actual_hoy": 1149.0,
+    "diff_abs": 250.0,
+    "diff_pct": 27.81
+  },
+  {
+    "plu": "16133",
+    "nombre": "Donuts Con Baño Negro Relleno De Dulce De Leche Premium 1u",
+    "marca": "Premium",
+    "categoria": "Panaderia Propia > Panaderia > Donuts y Tulipas > Almacén",
+    "precio_antes": 899.0,
+    "precio_hoy": 1149.0,
+    "precio_actual_hoy": 1149.0,
+    "diff_abs": 250.0,
+    "diff_pct": 27.81
+  },
+  {
+    "plu": "18808",
+    "nombre": "Queso Por Salut Puyehue Sin Sal Agregada x Kg",
+    "marca": "Puyehue",
+    "categoria": "Quesos Blandos > Quesos > Queso Port Salut > Frescos",
+    "precio_antes": 14999.0,
+    "precio_hoy": 18899.0,
+    "precio_actual_hoy": 18899.0,
+    "diff_abs": 3900.0,
+    "diff_pct": 26.0
+  },
+  {
+    "plu": "595772",
+    "nombre": "Tostadas Finas Salvado Cristal 140g",
+    "marca": "Cristal",
+    "categoria": "Tostadas > Panificados > Panaderia Propia > Panaderia > Almacén",
+    "precio_antes": 1899.0,
+    "precio_hoy": 2390.0,
+    "precio_actual_hoy": 2390.0,
+    "diff_abs": 491.0,
+    "diff_pct": 25.86
   }
 ]
