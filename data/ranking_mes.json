@@ -1,5 +1,16 @@
 [
   {
+    "plu": "563822",
+    "nombre": "Salsa Bbq Original Tgi Fridays 396g",
+    "marca": "Tgi Fridays",
+    "categoria": "Almacén > Aderezos y Salsas",
+    "precio_antes": 6715.0,
+    "precio_hoy": 16950.0,
+    "precio_actual_hoy": 16950.0,
+    "diff_abs": 10235.0,
+    "diff_pct": 152.42
+  },
+  {
     "plu": "583237",
     "nombre": "Queso Para Plancha Con Orégano El Pastor 175g",
     "marca": "El Pastor",
@@ -11,15 +22,26 @@
     "diff_pct": 140.03
   },
   {
+    "plu": "709",
+    "nombre": "Pimiento Amarillo   Xkg   ",
+    "marca": NaN,
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 3799.0,
+    "precio_hoy": 8999.0,
+    "precio_actual_hoy": 8999.0,
+    "diff_abs": 5200.0,
+    "diff_pct": 136.88
+  },
+  {
     "plu": "671",
     "nombre": "Pimiento Rojo   Xkg",
     "marca": NaN,
     "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
-    "precio_antes": 3699.0,
+    "precio_antes": 3899.0,
     "precio_hoy": 8699.0,
     "precio_actual_hoy": 8699.0,
-    "diff_abs": 5000.0,
-    "diff_pct": 135.17
+    "diff_abs": 4800.0,
+    "diff_pct": 123.11
   },
   {
     "plu": "583238",
@@ -33,15 +55,26 @@
     "diff_pct": 118.02
   },
   {
-    "plu": "35070",
-    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
-    "marca": "Cosecha Criolla",
+    "plu": "13965",
+    "nombre": "Pimiento Amarillo Especial X 1 Kgm",
+    "marca": "Coto",
     "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
-    "precio_antes": 4299.0,
-    "precio_hoy": 8999.0,
-    "precio_actual_hoy": 8999.0,
-    "diff_abs": 4700.0,
-    "diff_pct": 109.33
+    "precio_antes": 4799.0,
+    "precio_hoy": 9999.0,
+    "precio_actual_hoy": 9999.0,
+    "diff_abs": 5200.0,
+    "diff_pct": 108.36
+  },
+  {
+    "plu": "42210",
+    "nombre": "Pata Muslo Con Piel X Kg Congelados",
+    "marca": "Coto",
+    "categoria": "por Kg > X Kg > Pollo Trozado Congelado > Pata Muslo con Piel > Frescos > Aves",
+    "precio_antes": 3499.0,
+    "precio_hoy": 7199.0,
+    "precio_actual_hoy": 7199.0,
+    "diff_abs": 3700.0,
+    "diff_pct": 105.74
   },
   {
     "plu": "43626",
@@ -66,37 +99,15 @@
     "diff_pct": 94.76
   },
   {
-    "plu": "672",
-    "nombre": "Pimiento Verde   Xkg",
-    "marca": "-",
-    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
-    "precio_antes": 3299.0,
-    "precio_hoy": 6299.0,
-    "precio_actual_hoy": 6299.0,
-    "diff_abs": 3000.0,
-    "diff_pct": 90.94
-  },
-  {
-    "plu": "598",
-    "nombre": "Brocoli X Kg",
-    "marca": "Nuestras Verduras",
-    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Brocoli",
-    "precio_antes": 3699.0,
-    "precio_hoy": 6999.0,
-    "precio_actual_hoy": 6999.0,
-    "diff_abs": 3300.0,
-    "diff_pct": 89.21
-  },
-  {
-    "plu": "42212",
-    "nombre": "Muslo Con Piel X Kg Congelados",
-    "marca": "Coto",
-    "categoria": "por Kg > Pollo Trozado Congelado > Muslo con Piel > Frescos > Aves",
-    "precio_antes": 3999.0,
-    "precio_hoy": 7499.0,
-    "precio_actual_hoy": 7499.0,
-    "diff_abs": 3500.0,
-    "diff_pct": 87.52
+    "plu": "35070",
+    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
+    "marca": "Cosecha Criolla",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas > Frutas y Verduras > Frescos",
+    "precio_antes": 4699.0,
+    "precio_hoy": 8999.0,
+    "precio_actual_hoy": 8999.0,
+    "diff_abs": 4300.0,
+    "diff_pct": 91.51
   },
   {
     "plu": "514422",
@@ -121,6 +132,17 @@
     "diff_pct": 80.03
   },
   {
+    "plu": "672",
+    "nombre": "Pimiento Verde   Xkg",
+    "marca": "-",
+    "categoria": "Verduras > Pimientos Morrones > Hortalizas Livianas > Hortalizas > Frutas y Verduras > Frutas Y Verduras > Frescos",
+    "precio_antes": 3499.0,
+    "precio_hoy": 6299.0,
+    "precio_actual_hoy": 6299.0,
+    "diff_abs": 2800.0,
+    "diff_pct": 80.02
+  },
+  {
     "plu": "481582",
     "nombre": "Queso En Aceite Reserva El Pastor Paq 200 Grm",
     "marca": "El Pastor",
@@ -130,6 +152,17 @@
     "precio_actual_hoy": 17999.0,
     "diff_abs": 8000.0,
     "diff_pct": 80.01
+  },
+  {
+    "plu": "563827",
+    "nombre": "Salsa En Polvo Clasico Tajin 142g",
+    "marca": "Tajin",
+    "categoria": "Almacén > Aderezos y Salsas",
+    "precio_antes": 16425.0,
+    "precio_hoy": 29000.0,
+    "precio_actual_hoy": 29000.0,
+    "diff_abs": 12575.0,
+    "diff_pct": 76.56
   },
   {
     "plu": "481585",
@@ -165,6 +198,17 @@
     "diff_pct": 75.01
   },
   {
+    "plu": "2734",
+    "nombre": "Dulce De Leche ILOLAY Repostero Pote 400g",
+    "marca": "Ilolay",
+    "categoria": "Lácteos > Frescos > Dulce de Leche",
+    "precio_antes": 2659.0,
+    "precio_hoy": 4585.0,
+    "precio_actual_hoy": 4585.0,
+    "diff_abs": 1926.0,
+    "diff_pct": 72.43
+  },
+  {
     "plu": "46139",
     "nombre": "Lomo Horneado Fetea Bocatti . 1 Kgm",
     "marca": "Bocatti",
@@ -174,49 +218,5 @@
     "precio_actual_hoy": 32190.0,
     "diff_abs": 13081.0,
     "diff_pct": 68.45
-  },
-  {
-    "plu": "38889",
-    "nombre": "Lomo Horneado BOCATTI X Kg (Por pieza)",
-    "marca": "Bocatti",
-    "categoria": "Lomo > Frescos > Fiambres",
-    "precio_antes": 19109.0,
-    "precio_hoy": 32190.0,
-    "precio_actual_hoy": 32190.0,
-    "diff_abs": 13081.0,
-    "diff_pct": 68.45
-  },
-  {
-    "plu": "268985",
-    "nombre": "Dulce De Membrillo Esnaola 700g",
-    "marca": "Esnaola",
-    "categoria": "Quesos > Membrillo > Frescos > FIAMBRERIA > Dulces > DULCES > ALIMENTOS FRESCOS",
-    "precio_antes": 8499.0,
-    "precio_hoy": 13999.0,
-    "precio_actual_hoy": 13999.0,
-    "diff_abs": 5500.0,
-    "diff_pct": 64.71
-  },
-  {
-    "plu": "268986",
-    "nombre": "Dulce De Batata A La Vainilla Esnaola 700g",
-    "marca": "Esnaola",
-    "categoria": "Quesos > Frescos > FIAMBRERIA > Dulces > DULCES > Batata > ALIMENTOS FRESCOS",
-    "precio_antes": 6399.0,
-    "precio_hoy": 10499.0,
-    "precio_actual_hoy": 10499.0,
-    "diff_abs": 4100.0,
-    "diff_pct": 64.07
-  },
-  {
-    "plu": "268984",
-    "nombre": "Dulce De Batata Sabor A Vainilla Y Chocolate Esnaola 700g",
-    "marca": "Esnaola",
-    "categoria": "Quesos > Frescos > FIAMBRERIA > Dulces > DULCES > Batata y Chocolate > ALIMENTOS FRESCOS",
-    "precio_antes": 6399.0,
-    "precio_hoy": 10499.0,
-    "precio_actual_hoy": 10499.0,
-    "diff_abs": 4100.0,
-    "diff_pct": 64.07
   }
 ]
