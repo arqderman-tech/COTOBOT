@@ -1,14 +1,14 @@
 [
   {
-    "plu": "563822",
-    "nombre": "Salsa Bbq Original Tgi Fridays 396g",
-    "marca": "Tgi Fridays",
-    "categoria": "Almacén > Aderezos y Salsas",
-    "precio_antes": 6715.0,
-    "precio_hoy": 16950.0,
-    "precio_actual_hoy": 16950.0,
-    "diff_abs": 10235.0,
-    "diff_pct": 152.42
+    "plu": "569957",
+    "nombre": "TOMATE CHERRY COMP MIX X400GR",
+    "marca": "Compostela",
+    "categoria": "Verduras > Verdura Empacada > Frutas y Verduras > Frescos",
+    "precio_antes": 2199.0,
+    "precio_hoy": 7399.0,
+    "precio_actual_hoy": 6289.15,
+    "diff_abs": 5200.0,
+    "diff_pct": 236.47
   },
   {
     "plu": "583237",
@@ -88,6 +88,39 @@
     "diff_pct": 105.6
   },
   {
+    "plu": "614538",
+    "nombre": "Lentejas De Chocolate Poema 80g",
+    "marca": "Poema",
+    "categoria": "Golosinas > Confituras > Confites > Almacén",
+    "precio_antes": 2989.13,
+    "precio_hoy": 6037.99,
+    "precio_actual_hoy": 4025.53,
+    "diff_abs": 3048.86,
+    "diff_pct": 102.0
+  },
+  {
+    "plu": "598",
+    "nombre": "Brocoli X Kg",
+    "marca": "Nuestras Verduras",
+    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Brocoli",
+    "precio_antes": 3499.0,
+    "precio_hoy": 6999.0,
+    "precio_actual_hoy": 6999.0,
+    "diff_abs": 3500.0,
+    "diff_pct": 100.03
+  },
+  {
+    "plu": "614536",
+    "nombre": "Pasas De Uva Con Chocolate Poema 80g",
+    "marca": "Poema",
+    "categoria": "Pasas de Uva > Golosinas > Confituras > Almacén",
+    "precio_antes": 2391.31,
+    "precio_hoy": 4657.99,
+    "precio_actual_hoy": 3105.48,
+    "diff_abs": 2266.68,
+    "diff_pct": 94.79
+  },
+  {
     "plu": "525292",
     "nombre": "Arroz Arborio Terrasana Paq 500 Grm",
     "marca": "Terrasana",
@@ -110,10 +143,10 @@
     "diff_pct": 91.51
   },
   {
-    "plu": "514422",
-    "nombre": "Arroz Integral Terrasana Bsa 500 Grm",
+    "plu": "502917",
+    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
     "marca": "Terrasana",
-    "categoria": "Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
+    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
     "precio_antes": 2499.0,
     "precio_hoy": 4499.0,
     "precio_actual_hoy": 4499.0,
@@ -121,10 +154,10 @@
     "diff_pct": 80.03
   },
   {
-    "plu": "502917",
-    "nombre": "Arroz Blanco, Grano  Terrasana Bsa 500 Grm",
+    "plu": "514422",
+    "nombre": "Arroz Integral Terrasana Bsa 500 Grm",
     "marca": "Terrasana",
-    "categoria": "Productos Orgánicos > Orgánicos > Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
+    "categoria": "Frutas y Verduras > Frescos > Dietetica > Arroz y Legumbres > Arroz > Almacén",
     "precio_antes": 2499.0,
     "precio_hoy": 4499.0,
     "precio_actual_hoy": 4499.0,
@@ -154,17 +187,6 @@
     "diff_pct": 80.01
   },
   {
-    "plu": "563827",
-    "nombre": "Salsa En Polvo Clasico Tajin 142g",
-    "marca": "Tajin",
-    "categoria": "Almacén > Aderezos y Salsas",
-    "precio_antes": 16425.0,
-    "precio_hoy": 29000.0,
-    "precio_actual_hoy": 29000.0,
-    "diff_abs": 12575.0,
-    "diff_pct": 76.56
-  },
-  {
     "plu": "481585",
     "nombre": "Queso De Mezcla Añejo Pata Vie EL PASTOR Paq 200 Grm",
     "marca": "El Pastor",
@@ -174,17 +196,6 @@
     "precio_actual_hoy": 17599.0,
     "diff_abs": 7600.0,
     "diff_pct": 76.01
-  },
-  {
-    "plu": "65678",
-    "nombre": "Espinaca X Uni",
-    "marca": NaN,
-    "categoria": "Verduras de Hoja > Verduras > Frutas y Verduras > Frescos > Espinaca",
-    "precio_antes": 1999.0,
-    "precio_hoy": 3499.0,
-    "precio_actual_hoy": 3499.0,
-    "diff_abs": 1500.0,
-    "diff_pct": 75.04
   },
   {
     "plu": "586520",
@@ -207,16 +218,5 @@
     "precio_actual_hoy": 4585.0,
     "diff_abs": 1926.0,
     "diff_pct": 72.43
-  },
-  {
-    "plu": "46139",
-    "nombre": "Lomo Horneado Fetea Bocatti . 1 Kgm",
-    "marca": "Bocatti",
-    "categoria": "Lomo > Frescos > Fiambres",
-    "precio_antes": 19109.0,
-    "precio_hoy": 32190.0,
-    "precio_actual_hoy": 32190.0,
-    "diff_abs": 13081.0,
-    "diff_pct": 68.45
   }
 ]

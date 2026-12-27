@@ -22,6 +22,17 @@
     "diff_pct": 60.02
   },
   {
+    "plu": "251876",
+    "nombre": "Leche Larga Vida Parcialmente Descremada Liviana 1% La Serenisima 1l",
+    "marca": "La Serenisima",
+    "categoria": "Lácteos > Leches Larga Vida > Leches Descremadas > Leches > Frescos",
+    "precio_antes": 1970.0,
+    "precio_hoy": 3030.0,
+    "precio_actual_hoy": 2272.5,
+    "diff_abs": 1060.0,
+    "diff_pct": 53.81
+  },
+  {
     "plu": "483399",
     "nombre": "Leche Larga Vida Parcialmente Descremada LA SERENISIMA 2% 1l",
     "marca": "La Serenisima",
@@ -37,17 +48,6 @@
     "nombre": "Leche Larga Vida Entera Ua Clasica 3% LA SERENISIMA 1l",
     "marca": "La Serenisima",
     "categoria": "Lácteos > Leches Larga Vida > Leches Enteras > Leches > Frescos",
-    "precio_antes": 1970.0,
-    "precio_hoy": 3030.0,
-    "precio_actual_hoy": 2272.5,
-    "diff_abs": 1060.0,
-    "diff_pct": 53.81
-  },
-  {
-    "plu": "251876",
-    "nombre": "Leche Larga Vida Parcialmente Descremada Liviana 1% La Serenisima 1l",
-    "marca": "La Serenisima",
-    "categoria": "Lácteos > Leches Larga Vida > Leches Descremadas > Leches > Frescos",
     "precio_antes": 1970.0,
     "precio_hoy": 3030.0,
     "precio_actual_hoy": 2272.5,
@@ -77,8 +77,8 @@
     "diff_pct": 44.45
   },
   {
-    "plu": "13380",
-    "nombre": "Jamon Cocido Clásico Fetead Lario X Kg",
+    "plu": "13379",
+    "nombre": "Jamon Cocido Clasico Lario x Kg (Por pieza)",
     "marca": "Lario",
     "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
     "precio_antes": 16899.0,
@@ -88,8 +88,8 @@
     "diff_pct": 43.14
   },
   {
-    "plu": "13379",
-    "nombre": "Jamon Cocido Clasico Lario x Kg (Por pieza)",
+    "plu": "13380",
+    "nombre": "Jamon Cocido Clásico Fetead Lario X Kg",
     "marca": "Lario",
     "categoria": "Jamón Cocido > Jamón > Frescos > Fiambres",
     "precio_antes": 16899.0,
